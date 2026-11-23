@@ -1,0 +1,4 @@
+ID,Name,Age,Course,Marks
+ST101,Rahul,21,Python,88.5
+ST102,Priya,20,Java,92.0
+ST103,Arun,22,Data Science,76.5
