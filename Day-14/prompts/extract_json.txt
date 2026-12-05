@@ -1,0 +1,5 @@
+Extract these fields from the text below and return only JSON with exactly these keys: <<keys>>
+Use the date format as written in the text.
+
+Text:
+<<text>>

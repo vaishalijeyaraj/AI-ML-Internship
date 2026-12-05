@@ -1,0 +1,3 @@
+Write one SQLite query for this request: <<request>>
+Table: <<table_schema>>
+Return only the SQL.

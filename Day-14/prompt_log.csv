@@ -1,0 +1,278 @@
+category,name,prompt_tokens,completion_tokens,reasoning_tokens,total_tokens,words_in_answer,finish_reason,prompt,system,answer,cost_usd,cost_per_1000_calls_usd,reasoning_share
+summarization,S01 plain,226,138,12,364,76,stop,"Summarize the following text.
+
+Meridian Bank reported third-quarter net profit of Rs 4,200 crore, up 18% from a year earlier, helped by a 22% rise in loan growth and a stable net interest margin of 3.6%. Gross non-performing assets rose slightly to 2.1% of loans from 1.9% last quarter, mainly due to stress in the small business segment. The bank set aside Rs 650 crore for bad loans, 12% more than last quarter. Management said it expects loan growth to stay strong through the year but warned that rising funding costs could squeeze margins in the coming quarters. The board declared an interim dividend of Rs 8 per share.",You are a helpful assistant.,"Meridian Bank posted a Q3 net profit of ₹4,200 cr, up 18% YoY, driven by 22% loan growth and a steady 3.6% net interest margin. Gross NPA rose to 2.1% of loans (from 1.9%) mainly due to small‑business stress, prompting a ₹650 cr provisioning (12% higher than Q2). Management expects continued loan growth but cautions that higher funding costs may pressure margins later in the year. The board announced an interim dividend of ₹8 per share.",5.8349999999999995e-05,0.05834999999999999,0.09
+summarization,S02 three bullets,232,350,220,582,73,stop,"Summarize the following text in exactly 3 bullet points.
+
+Meridian Bank reported third-quarter net profit of Rs 4,200 crore, up 18% from a year earlier, helped by a 22% rise in loan growth and a stable net interest margin of 3.6%. Gross non-performing assets rose slightly to 2.1% of loans from 1.9% last quarter, mainly due to stress in the small business segment. The bank set aside Rs 650 crore for bad loans, 12% more than last quarter. Management said it expects loan growth to stay strong through the year but warned that rising funding costs could squeeze margins in the coming quarters. The board declared an interim dividend of Rs 8 per share.",You are a helpful assistant.,"- Q3 net profit rose 18% YoY to ₹4,200 cr, driven by 22% loan growth and a stable 3.6% net‑interest margin.  
+- Gross NPA climbed to 2.1% of loans (from 1.9%), with a ₹650 cr provision for bad loans—12% higher—primarily due to stress in the small‑business segment.  
+- Management foresees continued strong loan growth but cautions that rising funding costs could compress margins; the board announced an interim dividend of ₹8 per share.",0.0001224,0.1224,0.63
+summarization,S03 25 words max,233,212,156,445,25,stop,"Summarize the following text in no more than 25 words.
+
+Meridian Bank reported third-quarter net profit of Rs 4,200 crore, up 18% from a year earlier, helped by a 22% rise in loan growth and a stable net interest margin of 3.6%. Gross non-performing assets rose slightly to 2.1% of loans from 1.9% last quarter, mainly due to stress in the small business segment. The bank set aside Rs 650 crore for bad loans, 12% more than last quarter. Management said it expects loan growth to stay strong through the year but warned that rising funding costs could squeeze margins in the coming quarters. The board declared an interim dividend of Rs 8 per share.",You are a helpful assistant.,"Meridian Bank Q3 net profit rose 18% to Rs 4,200 cr, loan growth up 22%, NPA 2.1%, Rs 650 cr provision, interim dividend Rs 8/share.",8.1075e-05,0.08107500000000001,0.74
+summarization,S04 analyst role,235,229,73,464,103,stop,"Summarize the following text.
+
+Meridian Bank reported third-quarter net profit of Rs 4,200 crore, up 18% from a year earlier, helped by a 22% rise in loan growth and a stable net interest margin of 3.6%. Gross non-performing assets rose slightly to 2.1% of loans from 1.9% last quarter, mainly due to stress in the small business segment. The bank set aside Rs 650 crore for bad loans, 12% more than last quarter. Management said it expects loan growth to stay strong through the year but warned that rising funding costs could squeeze margins in the coming quarters. The board declared an interim dividend of Rs 8 per share.",You are a senior banking analyst writing for investors. Be precise and neutral.,"Meridian Bank posted a third‑quarter net profit of ₹4,200 cr, up 18 % YoY, driven by a 22 % rise in loan growth and a stable net interest margin of 3.6 %. Gross non‑performing assets increased to 2.1 % of loans from 1.9 % in the prior quarter, largely due to stress in the small‑business segment. The bank provisioned ₹650 cr for bad loans, 12 % higher than the previous quarter. Management expects loan growth to remain robust for the year but cautions that higher funding costs could compress margins in future quarters. The board announced an interim dividend of ₹8 per share.",8.6325e-05,0.086325,0.32
+summarization,S05 risk and good news,239,352,228,591,75,stop,"Summarize in two parts, each one sentence: 'Good news:' and 'Risk:'.
+
+Meridian Bank reported third-quarter net profit of Rs 4,200 crore, up 18% from a year earlier, helped by a 22% rise in loan growth and a stable net interest margin of 3.6%. Gross non-performing assets rose slightly to 2.1% of loans from 1.9% last quarter, mainly due to stress in the small business segment. The bank set aside Rs 650 crore for bad loans, 12% more than last quarter. Management said it expects loan growth to stay strong through the year but warned that rising funding costs could squeeze margins in the coming quarters. The board declared an interim dividend of Rs 8 per share.",You are a helpful assistant.,"**Good news:** Meridian Bank posted an 18% jump in Q3 net profit to Rs 4,200 crore, driven by 22% loan growth and a steady 3.6% net interest margin, and it declared an interim dividend of Rs 8 per share.  
+
+**Risk:** The bank faces potential margin pressure from rising funding costs, a slight uptick in gross non‑performing assets to 2.1% of loans—primarily from stressed small businesses—and a higher provisioning of Rs 650 crore for bad loans.",0.00012352499999999998,0.12352499999999998,0.65
+extraction,E01 JSON keys,244,385,276,629,22,stop,"Extract these fields from the email below and return only JSON with exactly these keys: invoice_number, vendor, invoice_date, due_date, amount_rs (a number), contact_person, contact_email, gst_number
+
+Email:
+Subject: Payment reminder - Invoice INV-2026-0417
+Hello Ravi, this is a reminder from Kaveri Textiles that invoice INV-2026-0417 dated 14 October 2026 for Rs 1,86,500 remains unpaid. The payment was due on 13 November 2026. Please pay by UPI to kaveri@upi. A late fee of 2% per month applies after the due date. For queries, contact Meena Iyer at accounts@kaveritextiles.example or call 0422-5550147.",You are a helpful assistant.,"```json
+{
+  ""invoice_number"": ""INV-2026-0417"",
+  ""vendor"": ""Kaveri Textiles"",
+  ""invoice_date"": ""2026-10-14"",
+  ""due_date"": ""2026-11-13"",
+  ""amount_rs"": 186500,
+  ""contact_person"": ""Meena Iyer"",
+  ""contact_email"": ""accounts@kaveritextiles.example"",
+  ""gst_number"": null
+}
+```",0.0001338,0.1338,0.72
+extraction,E02 null rule,261,326,219,587,26,stop,"Extract these fields from the email below and return only JSON with exactly these keys: invoice_number, vendor, invoice_date, due_date, amount_rs (a number), contact_person, contact_email, gst_number
+
+Email:
+Subject: Payment reminder - Invoice INV-2026-0417
+Hello Ravi, this is a reminder from Kaveri Textiles that invoice INV-2026-0417 dated 14 October 2026 for Rs 1,86,500 remains unpaid. The payment was due on 13 November 2026. Please pay by UPI to kaveri@upi. A late fee of 2% per month applies after the due date. For queries, contact Meena Iyer at accounts@kaveritextiles.example or call 0422-5550147.
+
+If a field is not stated in the email, use null. Do not guess.",You are a helpful assistant.,"```json
+{
+  ""invoice_number"": ""INV-2026-0417"",
+  ""vendor"": ""Kaveri Textiles"",
+  ""invoice_date"": ""14 October 2026"",
+  ""due_date"": ""13 November 2026"",
+  ""amount_rs"": 186500,
+  ""contact_person"": ""Meena Iyer"",
+  ""contact_email"": ""accounts@kaveritextiles.example"",
+  ""gst_number"": null
+}
+```",0.00011737500000000001,0.11737500000000001,0.67
+extraction,E03 strict system,261,414,336,675,7,stop,"Extract these fields from the email below and return only JSON with exactly these keys: invoice_number, vendor, invoice_date, due_date, amount_rs (a number), contact_person, contact_email, gst_number
+
+Email:
+Subject: Payment reminder - Invoice INV-2026-0417
+Hello Ravi, this is a reminder from Kaveri Textiles that invoice INV-2026-0417 dated 14 October 2026 for Rs 1,86,500 remains unpaid. The payment was due on 13 November 2026. Please pay by UPI to kaveri@upi. A late fee of 2% per month applies after the due date. For queries, contact Meena Iyer at accounts@kaveritextiles.example or call 0422-5550147.",You are a data extraction tool. Output only valid JSON. Never guess; use null for anything not explicitly stated.,"{""invoice_number"":""INV-2026-0417"",""vendor"":""Kaveri Textiles"",""invoice_date"":""14 October 2026"",""due_date"":""13 November 2026"",""amount_rs"":186500,""contact_person"":""Meena Iyer"",""contact_email"":""accounts@kaveritextiles.example"",""gst_number"":null}",0.00014377499999999998,0.143775,0.81
+generation,G01 email friendly,156,246,107,402,75,stop,"Write a friendly, polite payment reminder email. Customer: Mr. Nair. Invoice INV-2026-0417 for Rs 1,86,500 was due on 13 November 2026 and is now three weeks overdue. Ask for payment by 12 December 2026. Maximum 120 words. Include the invoice number, the amount and the payment deadline.",You are a helpful assistant.,"Subject: Friendly Reminder – Invoice INV‑2026‑0417
+
+Dear Mr. Nair,
+
+I hope you’re well. We noticed that Invoice INV‑2026‑0417 (Rs 1,86,500) was due on 13 Nov 2026 and is now three weeks overdue. Could you please arrange payment by 12 Dec 2026? If you’ve already sent the payment, kindly disregard this note.
+
+Thank you for your prompt attention. Please let me know if you need any assistance.
+
+Warm regards,
+
+[Your Name]  
+[Your Position]  
+[Company]  
+[Contact Information]",8.55e-05,0.0855,0.43
+generation,G02 email firm,156,652,520,808,68,stop,"Write a firm, formal payment reminder email. Customer: Mr. Nair. Invoice INV-2026-0417 for Rs 1,86,500 was due on 13 November 2026 and is now three weeks overdue. Ask for payment by 12 December 2026. Maximum 120 words. Include the invoice number, the amount and the payment deadline.",You are a helpful assistant.,"**Subject:** Payment Reminder – Invoice INV-2026-0417  
+
+Dear Mr. Nair,
+
+This is a formal reminder that Invoice **INV-2026-0417**, amounting to **Rs 1,86,500**, was due on **13 November 2026**. As of today, the payment is three weeks overdue. Please remit the outstanding balance by **12 December 2026**. Failure to comply may result in additional charges or collection action.
+
+Thank you for your prompt attention.
+
+Sincerely,  
+[Your Name]  
+[Your Position]  
+[Company]",0.0002073,0.20729999999999998,0.8
+generation,G03 python function,125,167,124,292,15,stop,"Write a Python function named compound_amount(principal, annual_rate_percent, years) that returns the final amount after compound interest (compounded annually), rounded to 2 decimal places. Return only the code, with no explanation.",You are a helpful assistant.,"def compound_amount(principal, annual_rate_percent, years):
+    return round(principal * (1 + annual_rate_percent / 100) ** years, 2)",5.9474999999999996e-05,0.05947499999999999,0.74
+reasoning,R01 up-down trap,128,260,126,388,55,stop,"A stock priced at Rs 400 falls 20% on Monday and rises 25% on Tuesday. What is the price after Tuesday?
+
+Think step by step. Put the final number on the last line as 'ANSWER: <number>'.",You are a helpful assistant.,"1. **Initial price**: Rs 400  
+2. **Monday – 20 % drop**  
+   \[
+   400 \times (1 - 0.20) = 400 \times 0.80 = 320
+   \]  
+   Price after Monday: Rs 320  
+3. **Tuesday – 25 % rise**  
+   \[
+   320 \times (1 + 0.25) = 320 \times 1.25 = 400
+   \]  
+   Price after Tuesday: Rs 400  
+
+**ANSWER: 400**",8.759999999999999e-05,0.08759999999999998,0.48
+reasoning,R02 simple interest,127,303,97,430,93,stop,"Rs 50,000 is invested at 12% simple interest per year for 3 years. What is the total interest earned?
+
+Think step by step. Put the final number on the last line as 'ANSWER: <number>'.",You are a helpful assistant.,"**Step 1: Identify the variables**
+
+- Principal \(P = \text{Rs } 50,000\)
+- Simple interest rate per year \(r = 12\% = 0.12\)
+- Time period \(t = 3\) years
+
+**Step 2: Use the simple interest formula**
+
+\[
+I = P \times r \times t
+\]
+
+**Step 3: Plug in the values**
+
+\[
+I = 50{,}000 \times 0.12 \times 3
+\]
+
+**Step 4: Perform the multiplication**
+
+1. \(50{,}000 \times 0.12 = 6{,}000\)
+2. \(6{,}000 \times 3 = 18{,}000\)
+
+**Step 5: Result**
+
+The total interest earned over 3 years is **Rs 18,000**.
+
+ANSWER: 18000",0.000100425,0.100425,0.32
+reasoning,R03 break-even,141,254,65,395,113,stop,"A shop has fixed costs of Rs 60,000 per month. Each unit sells for Rs 500 and costs Rs 350 to make. How many units must it sell per month to break even?
+
+Think step by step. Put the final number on the last line as 'ANSWER: <number>'.",You are a helpful assistant.,"**Step 1: Identify the fixed costs**  
+The shop’s fixed costs are given as **Rs 60,000 per month**.
+
+**Step 2: Determine the selling price per unit**  
+Each unit sells for **Rs 500**.
+
+**Step 3: Determine the variable cost per unit**  
+The cost to make each unit is **Rs 350**.
+
+**Step 4: Calculate the contribution margin per unit**  
+Contribution margin = Selling price – Variable cost  
+\( = 500 - 350 = 150 \) rupees per unit.
+
+**Step 5: Compute the break‑even quantity**  
+Break‑even units = Fixed costs ÷ Contribution margin per unit  
+\( = 60{,}000 \div 150 = 400 \).
+
+So the shop must sell **400 units** per month to break even.
+
+ANSWER: 400",8.6775e-05,0.08677499999999999,0.26
+reasoning,R04 GST trap,121,416,172,537,104,stop,"A product costs Rs 5,900 including 18% GST. What was the price before GST?
+
+Think step by step. Put the final number on the last line as 'ANSWER: <number>'.",You are a helpful assistant.,"To find the price before GST, we reverse‑engineer the 18 % tax that was added.
+
+1. **Understand the relationship**  
+   The final price (including GST) is the original price plus 18 % of that original price.  
+   \[
+   \text{Final price} = \text{Original price} \times (1 + 0.18) = \text{Original price} \times 1.18
+   \]
+
+2. **Set up the equation**  
+   Let \(P\) be the price before GST.  
+   \[
+   5900 = P \times 1.18
+   \]
+
+3. **Solve for \(P\)**  
+   \[
+   P = \frac{5900}{1.18}
+   \]
+
+4. **Compute the division**  
+   \[
+   \frac{5900}{1.18} = 5000
+   \]
+   (Because \(5000 \times 1.18 = 5900\).)
+
+So the price before GST was **Rs 5,000**.
+
+ANSWER: 5000",0.000133875,0.133875,0.41
+reasoning,R05 portfolio,137,269,54,406,95,stop,"A portfolio is 60% in fund A, which returned 10%, and 40% in fund B, which returned -5%. What is the overall portfolio return in percent?
+
+Think step by step. Put the final number on the last line as 'ANSWER: <number>'.",You are a helpful assistant.,"To find the overall portfolio return, weight each fund’s return by its proportion in the portfolio and then sum the results.
+
+1. **Fund A**  
+   - Weight: 60 % (0.60)  
+   - Return: 10 % (0.10)  
+   - Contribution to portfolio return:  
+     \(0.60 \times 0.10 = 0.06\) or **6 %**
+
+2. **Fund B**  
+   - Weight: 40 % (0.40)  
+   - Return: –5 % (–0.05)  
+   - Contribution to portfolio return:  
+     \(0.40 \times (-0.05) = -0.02\) or **–2 %**
+
+3. **Add the contributions**  
+   \(6 \% + (-2 \%) = 4 \%\)
+
+So the portfolio’s overall return is **4 %**.
+
+ANSWER: 4%",9.0975e-05,0.090975,0.2
+library-test,L01 summarize template,259,383,228,642,100,stop,"Summarize the text below in exactly 3 bullet points for a busy executive.
+Use only facts stated in the text. Do not add causes or consequences that the text does not state.
+
+Text:
+Meridian Bank reported third-quarter net profit of Rs 4,200 crore, up 18% from a year earlier, helped by a 22% rise in loan growth and a stable net interest margin of 3.6%. Gross non-performing assets rose slightly to 2.1% of loans from 1.9% last quarter, mainly due to stress in the small business segment. The bank set aside Rs 650 crore for bad loans, 12% more than last quarter. Management said it expects loan growth to stay strong through the year but warned that rising funding costs could squeeze margins in the coming quarters. The board declared an interim dividend of Rs 8 per share.
+",You are a helpful assistant.,"- Q3 net profit was Rs 4,200 crore, an 18 % increase YoY, with loan growth up 22 % and a stable net interest margin of 3.6 %.  
+- Gross non‑performing assets rose to 2.1 % of loans (from 1.9 % last quarter), mainly due to stress in the small‑business segment; the bank provisioned Rs 650 crore for bad loans, 12 % higher than the previous quarter.  
+- The board declared an interim dividend of Rs 8 per share; management said loan growth is expected to remain strong but warned that rising funding costs could squeeze margins in coming quarters.",0.000134325,0.134325,0.6
+library-test,L02 firm email template,192,268,143,460,66,stop,"Write a payment reminder email. The tone must be firm and formal. Do not describe the email as friendly unless the tone is friendly. The email is addressed to Mr. Nair.
+Facts: invoice INV-2026-0417 for Rs 1,86,500 was due on 13 November 2026. Ask for payment by 12 December 2026.
+Maximum 120 words. Include the invoice number, the amount and the deadline.
+Use only the facts given. Do not mention penalties, fees or consequences unless they are listed above.
+",You are a helpful assistant.,"Subject: Payment Reminder – Invoice INV-2026-0417
+
+Dear Mr. Nair,
+
+This is a reminder that payment for Invoice INV-2026-0417, amounting to Rs 1,86,500, was due on 13 November 2026. Kindly arrange settlement by 12 December 2026.
+
+Please confirm receipt of this notice and advise on the expected payment date.
+
+Thank you for your prompt attention to this matter.
+
+Sincerely,
+
+[Your Name]  
+[Your Position]  
+[Company Name]  
+[Contact Information]",9.48e-05,0.0948,0.53
+library-test,L03 extraction template,271,385,307,656,7,stop,"Extract these fields from the text below and return only JSON with exactly these keys: invoice_number, vendor, invoice_date, due_date, amount_rs (a number), contact_person, contact_email, gst_number
+Use the date format as written in the text.
+
+Text:
+Subject: Payment reminder - Invoice INV-2026-0417
+Hello Ravi, this is a reminder from Kaveri Textiles that invoice INV-2026-0417 dated 14 October 2026 for Rs 1,86,500 remains unpaid. The payment was due on 13 November 2026. Please pay by UPI to kaveri@upi. A late fee of 2% per month applies after the due date. For queries, contact Meena Iyer at accounts@kaveritextiles.example or call 0422-5550147.
+","You are a data extraction tool. Output only valid JSON. Never guess; use null for anything not explicitly stated.
+","{""invoice_number"":""INV-2026-0417"",""vendor"":""Kaveri Textiles"",""invoice_date"":""14 October 2026"",""due_date"":""13 November 2026"",""amount_rs"":186500,""contact_person"":""Meena Iyer"",""contact_email"":""accounts@kaveritextiles.example"",""gst_number"":null}",0.00013582499999999998,0.13582499999999997,0.8
+library-test,L04 sentiment template,154,38,28,192,1,stop,"Classify the sentiment of this financial headline. Reply with only one word: positive, negative, or neutral.
+
+Headline: Quarterly profit jumps 30% as demand surges
+positive
+
+Headline: Company misses revenue targets and lays off 500 staff
+negative
+
+Headline: Board schedules routine meeting for next Tuesday
+neutral
+
+Headline: Shares tumble after CEO resigns unexpectedly
+",You are a helpful assistant.,negative,2.2950000000000002e-05,0.02295,0.74
+library-test,L05 math template,141,255,65,396,114,stop,"A shop has fixed costs of Rs 60,000 per month. Each unit sells for Rs 500 and costs Rs 350 to make. How many units must it sell per month to break even?
+
+Think step by step. Put the final number on the last line as 'ANSWER: <number>'.
+",You are a helpful assistant.,"**Step 1: Identify the fixed costs**  
+The shop’s fixed costs are given as **Rs 60,000 per month**.
+
+**Step 2: Determine the selling price per unit**  
+Each unit sells for **Rs 500**.
+
+**Step 3: Determine the variable cost per unit**  
+It costs **Rs 350** to make each unit.
+
+**Step 4: Calculate the contribution margin per unit**  
+Contribution margin = Selling price – Variable cost  
+\( = 500 - 350 = 150 \) rupees per unit.
+
+**Step 5: Compute the break‑even quantity**  
+Break‑even units = Fixed costs ÷ Contribution margin per unit  
+\( = 60{,}000 \div 150 = 400 \).
+
+So the shop must sell **400 units** per month to cover all its costs.
+
+ANSWER: 400",8.7075e-05,0.087075,0.25

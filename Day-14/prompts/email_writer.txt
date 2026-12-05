@@ -1,0 +1,4 @@
+Write a payment reminder email. The tone must be <<tone>>. Do not describe the email as friendly unless the tone is friendly. The email is addressed to <<customer>>.
+Facts: invoice <<invoice>> for <<amount>> was due on <<due_date>>. Ask for payment by <<deadline>>.
+Maximum <<max_words>> words. Include the invoice number, the amount and the deadline.
+Use only the facts given. Do not mention penalties, fees or consequences unless they are listed above.

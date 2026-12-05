@@ -1,0 +1,5 @@
+Summarize the text below in exactly <<num_points>> bullet points for <<audience>>.
+Use only facts stated in the text. Do not add causes or consequences that the text does not state.
+
+Text:
+<<text>>

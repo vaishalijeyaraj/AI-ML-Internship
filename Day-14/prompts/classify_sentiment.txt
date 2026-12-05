@@ -1,0 +1,12 @@
+Classify the sentiment of this financial headline. Reply with only one word: positive, negative, or neutral.
+
+Headline: Quarterly profit jumps 30% as demand surges
+positive
+
+Headline: Company misses revenue targets and lays off 500 staff
+negative
+
+Headline: Board schedules routine meeting for next Tuesday
+neutral
+
+Headline: <<headline>>
