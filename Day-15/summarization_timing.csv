@@ -1,0 +1,5 @@
+model,article,seconds,input words,summary words
+BART-large-CNN,Article 1 (story),4.8,55,36
+BART-large-CNN,Article 2 (numbers),3.8,51,34
+DistilBART,Article 1 (story),2.3,55,36
+DistilBART,Article 2 (numbers),2.2,51,34
