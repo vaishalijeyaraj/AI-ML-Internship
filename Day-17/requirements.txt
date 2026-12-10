@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+sentence-transformers
+chromadb==1.5.9
+groq
+python-dotenv
+requests
+pandas
+pytest
+httpx
+reportlab
+cryptography
+# IMPORTANT: pin chromadb to the version that worked for you on Day 16.
+#   In your Day 16 environment run:  pip show chromadb
+#   then change the chromadb line above to e.g.  chromadb==X.Y.Z
