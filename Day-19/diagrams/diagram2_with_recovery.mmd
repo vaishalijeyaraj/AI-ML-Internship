@@ -1,0 +1,32 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	start(start)
+	contextualize(contextualize)
+	retrieve(retrieve)
+	grade_evidence(grade_evidence)
+	rewrite(rewrite)
+	generate(generate)
+	fallback(fallback)
+	save_memory(save_memory)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> start;
+	contextualize --> retrieve;
+	fallback --> save_memory;
+	generate -.-> fallback;
+	generate -.-> save_memory;
+	grade_evidence -.-> fallback;
+	grade_evidence -.-> generate;
+	grade_evidence -.-> rewrite;
+	retrieve --> grade_evidence;
+	rewrite --> retrieve;
+	start -.-> contextualize;
+	start -.-> retrieve;
+	save_memory --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

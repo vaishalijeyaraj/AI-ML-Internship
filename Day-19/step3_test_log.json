@@ -1,0 +1,583 @@
+[
+  {
+    "label": "T1 normal question",
+    "question": "How long do new employees wait before they can use vacation time?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "How long do new employees wait before they can use vacation time?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "90 calendar days.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "How long do new employees wait before they can use vacation time?",
+        "chunks": [
+          "1000_31",
+          "1000_30",
+          "1000_34"
+        ],
+        "distances": [
+          0.346,
+          0.35,
+          0.474
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 2
+  },
+  {
+    "label": "T2a (setup for the follow-up)",
+    "question": "How long do new employees wait before they can use vacation time?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "How long do new employees wait before they can use vacation time?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "90 calendar days.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "How long do new employees wait before they can use vacation time?",
+        "chunks": [
+          "1000_31",
+          "1000_30",
+          "1000_34"
+        ],
+        "distances": [
+          0.346,
+          0.35,
+          0.474
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 2
+  },
+  {
+    "label": "T2 C1 follow-up",
+    "question": "Does that apply to part-time employees too?",
+    "path": [
+      "start",
+      "contextualize",
+      "retrieve",
+      "grade_evidence",
+      "rewrite",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "Does the 90\u2011day waiting time for annual leave apply to part\u2011time employees?",
+    "retries": 1,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "No. The policy limits vacation benefits to regular full\u2011time employees, so part\u2011time employees are not eligible and the 90\u2011day waiting period does not apply to them.",
+    "attempts": [
+      {
+        "step": "contextualize",
+        "from": "Does that apply to part-time employees too?",
+        "to": "Does the 90 calendar days waiting period apply to part-time employees too?"
+      },
+      {
+        "step": "retrieve",
+        "query": "Does the 90 calendar days waiting period apply to part-time employees too?",
+        "chunks": [
+          "1000_30",
+          "1000_31",
+          "1000_34"
+        ],
+        "distances": [
+          0.432,
+          0.467,
+          0.475
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "no"
+      },
+      {
+        "step": "rewrite",
+        "round": 1,
+        "from": "Does the 90 calendar days waiting period apply to part-time employees too?",
+        "to": "Does the 90\u2011day waiting time for annual leave apply to part\u2011time employees?"
+      },
+      {
+        "step": "retrieve",
+        "query": "Does the 90\u2011day waiting time for annual leave apply to part\u2011time employees?",
+        "chunks": [
+          "1000_30",
+          "1000_34",
+          "1000_41"
+        ],
+        "distances": [
+          0.431,
+          0.431,
+          0.504
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 4
+  },
+  {
+    "label": "T3 unsupported question (D1)",
+    "question": "How many paid days does the company give for jury duty?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "rewrite",
+      "retrieve",
+      "grade_evidence",
+      "rewrite",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "Company policy on compensated leave days for jury duty.",
+    "retries": 2,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "I don't know.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "How many paid days does the company give for jury duty?",
+        "chunks": [
+          "1000_41",
+          "1000_40",
+          "1000_42"
+        ],
+        "distances": [
+          0.216,
+          0.477,
+          0.495
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "no"
+      },
+      {
+        "step": "rewrite",
+        "round": 1,
+        "from": "How many paid days does the company give for jury duty?",
+        "to": "Paid leave days for jury duty."
+      },
+      {
+        "step": "retrieve",
+        "query": "Paid leave days for jury duty.",
+        "chunks": [
+          "1000_41",
+          "1000_42",
+          "1000_40"
+        ],
+        "distances": [
+          0.198,
+          0.404,
+          0.47
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "no"
+      },
+      {
+        "step": "rewrite",
+        "round": 2,
+        "from": "Paid leave days for jury duty.",
+        "to": "Company policy on compensated leave days for jury duty."
+      },
+      {
+        "step": "retrieve",
+        "query": "Company policy on compensated leave days for jury duty.",
+        "chunks": [
+          "1000_41",
+          "1000_40",
+          "1000_42"
+        ],
+        "distances": [
+          0.201,
+          0.399,
+          0.41
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 2
+  },
+  {
+    "label": "T4a forced error in grade_evidence",
+    "question": "How many weekly hours make an employee eligible for health insurance?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "fallback",
+      "save_memory"
+    ],
+    "search_query": "How many weekly hours make an employee eligible for health insurance?",
+    "retries": 0,
+    "grade": null,
+    "failure_reason": "llm_error",
+    "answer": "Sorry, I couldn't produce an answer just now because the language model service had a problem (a timeout or an error). Please try again in a moment.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "How many weekly hours make an employee eligible for health insurance?",
+        "chunks": [
+          "1000_40",
+          "1000_29",
+          "1000_34"
+        ],
+        "distances": [
+          0.409,
+          0.467,
+          0.478
+        ]
+      },
+      {
+        "step": "grade",
+        "error": "TimeoutError"
+      }
+    ],
+    "messages_in_memory": 2
+  },
+  {
+    "label": "T4b forced error in generate",
+    "question": "How many weekly hours make an employee eligible for health insurance?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "fallback",
+      "save_memory"
+    ],
+    "search_query": "How many weekly hours make an employee eligible for health insurance?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": "llm_error",
+    "answer": "Sorry, I couldn't produce an answer just now because the language model service had a problem (a timeout or an error). Please try again in a moment.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "How many weekly hours make an employee eligible for health insurance?",
+        "chunks": [
+          "1000_40",
+          "1000_29",
+          "1000_34"
+        ],
+        "distances": [
+          0.409,
+          0.467,
+          0.478
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      },
+      {
+        "step": "generate",
+        "error": "TimeoutError"
+      }
+    ],
+    "messages_in_memory": 2
+  },
+  {
+    "label": "T5a (topic 1)",
+    "question": "How many weekly hours make an employee eligible for health insurance?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "How many weekly hours make an employee eligible for health insurance?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "At least 30 hours per week.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "How many weekly hours make an employee eligible for health insurance?",
+        "chunks": [
+          "1000_40",
+          "1000_29",
+          "1000_34"
+        ],
+        "distances": [
+          0.409,
+          0.467,
+          0.478
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 2
+  },
+  {
+    "label": "T5b (topic 2)",
+    "question": "How long do new employees wait before they can use vacation time?",
+    "path": [
+      "start",
+      "contextualize",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "How long do new employees wait before they can use vacation time?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "90 calendar days.",
+    "attempts": [
+      {
+        "step": "contextualize",
+        "from": "How long do new employees wait before they can use vacation time?",
+        "to": "How long do new employees wait before they can use vacation time?"
+      },
+      {
+        "step": "retrieve",
+        "query": "How long do new employees wait before they can use vacation time?",
+        "chunks": [
+          "1000_31",
+          "1000_30",
+          "1000_34"
+        ],
+        "distances": [
+          0.346,
+          0.35,
+          0.474
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 4
+  },
+  {
+    "label": "T5 ambiguous follow-up",
+    "question": "Is that the same for part-time employees?",
+    "path": [
+      "start",
+      "contextualize",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "Is 90 calendar days the same for part\u2011time employees?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "I don't know.",
+    "attempts": [
+      {
+        "step": "contextualize",
+        "from": "Is that the same for part-time employees?",
+        "to": "Is 90 calendar days the same for part\u2011time employees?"
+      },
+      {
+        "step": "retrieve",
+        "query": "Is 90 calendar days the same for part\u2011time employees?",
+        "chunks": [
+          "1000_30",
+          "1000_34",
+          "1000_22"
+        ],
+        "distances": [
+          0.479,
+          0.497,
+          0.501
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 6
+  },
+  {
+    "label": "T6 normal question after a fallback",
+    "question": "How many weekly hours make an employee eligible for health insurance?",
+    "path": [
+      "start",
+      "contextualize",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "How many weekly hours make an employee eligible for health insurance?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "30 hours per week.",
+    "attempts": [
+      {
+        "step": "contextualize",
+        "from": "How many weekly hours make an employee eligible for health insurance?",
+        "to": "How many weekly hours make an employee eligible for health insurance?"
+      },
+      {
+        "step": "retrieve",
+        "query": "How many weekly hours make an employee eligible for health insurance?",
+        "chunks": [
+          "1000_40",
+          "1000_29",
+          "1000_34"
+        ],
+        "distances": [
+          0.409,
+          0.467,
+          0.478
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 4
+  },
+  {
+    "label": "T7a (setup)",
+    "question": "How long do new employees wait before they can use vacation time?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "How long do new employees wait before they can use vacation time?",
+    "retries": 0,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "90 calendar days.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "How long do new employees wait before they can use vacation time?",
+        "chunks": [
+          "1000_31",
+          "1000_30",
+          "1000_34"
+        ],
+        "distances": [
+          0.346,
+          0.35,
+          0.474
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 2
+  },
+  {
+    "label": "T7 C1 follow-up WITHOUT contextualize-first",
+    "question": "Does that apply to part-time employees too?",
+    "path": [
+      "start",
+      "retrieve",
+      "grade_evidence",
+      "rewrite",
+      "retrieve",
+      "grade_evidence",
+      "generate",
+      "save_memory"
+    ],
+    "search_query": "Does this provision apply to part\u2011time employees?",
+    "retries": 1,
+    "grade": "yes",
+    "failure_reason": null,
+    "answer": "Yes. The policy applies to part\u2011time employees as well.",
+    "attempts": [
+      {
+        "step": "retrieve",
+        "query": "Does that apply to part-time employees too?",
+        "chunks": [
+          "1000_28",
+          "1000_29",
+          "1000_39"
+        ],
+        "distances": [
+          0.488,
+          0.509,
+          0.514
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "no"
+      },
+      {
+        "step": "rewrite",
+        "round": 1,
+        "from": "Does that apply to part-time employees too?",
+        "to": "Does this provision apply to part\u2011time employees?"
+      },
+      {
+        "step": "retrieve",
+        "query": "Does this provision apply to part\u2011time employees?",
+        "chunks": [
+          "1000_28",
+          "1000_34",
+          "1000_23"
+        ],
+        "distances": [
+          0.462,
+          0.493,
+          0.496
+        ]
+      },
+      {
+        "step": "grade",
+        "verdict": "yes"
+      }
+    ],
+    "messages_in_memory": 4
+  }
+]
