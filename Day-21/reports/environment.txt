@@ -1,0 +1,18 @@
+OS: Windows-11-10.0.26300-SP0
+CPU: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+Logical cores: 16
+RAM GB: 7.7
+Python: 3.13.17
+fastapi: 0.166.0
+uvicorn: 0.56.0
+chromadb: 1.5.9
+groq: 1.7.0
+sentence-transformers: 6.3.0
+httpx: 0.28.1
+
+NOTE:
+This file is an environment snapshot and records FAKE_LLM_DELAY as None in the captured window.
+It is not the benchmark server's active environment.
+The V1/V2 fake-LLM load benchmark server was explicitly started with FAKE_LLM_DELAY=1.
+The benchmark warm-up verified fake mode by expecting the answer FAKE ANSWER.
+See benchmark_report.md and environment_record.md for the actual benchmark configuration and results.
