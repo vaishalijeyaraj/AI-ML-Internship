@@ -1,0 +1,162 @@
+[
+  {
+    "question": "What benefits does our employee handbook give full-time staff?",
+    "sub_questions": [
+      "What health insurance benefits are provided to full-time staff?",
+      "What retirement plan options are available to full-time employees?",
+      "What paid time off policies apply to full-time staff?",
+      "What professional development opportunities are offered to full-time employees?",
+      "What other perks or benefits are listed for full-time staff?"
+    ],
+    "source_scope": "internal",
+    "findings": [
+      {
+        "evidence_id": "E1",
+        "sub_question": "What health insurance benefits are provided to full-time staff?",
+        "text": "r injuries that occur during an employee’s voluntary participation in any off-duty recreational, social, or athletic activity sponsored by\n\nExample Company.\n\nF. Health Insurance\n\nAll employees classified by Example Company as regularly working at least 30 hours per week and their dependents currently are eligible to participate in Example Company’s medical, dental, and vision insurance plans starting the eligibility date defined by the plan (eligibility start date not specified in source template). Eligible employees may participate in the health insurance plan subject to all terms and conditions of the agreement between Example Company and the insurance carrier. Contact the Human Resources Manager for more information about health insurance benefits.\n\nG. Jury and Witness Duty\n\nExample Company will provide employees time off to serve, as required by law, on a jury, with reasonable advance notice. Example Company will also provide employees with time off to appear in court as a witness ",
+        "source_type": "internal",
+        "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 40"
+      },
+      {
+        "evidence_id": "E2",
+        "sub_question": "What paid time off policies apply to full-time staff?",
+        "text": "ation plan to provide eligible employees time off with pay so that they may be free from their regular duties for a period of rest and relaxation without loss of pay or benefits.\n\n1. Eligibility\n\nAll regular full-time employees are eligible for vacation benefits.\n\n2. Accrual\n\nEligible employees accrue vacation in accordance with the following schedule:\n\nVacation Accrual Policy\n\nThrough year 5 of employment: 10 days of vacation\n\nYears 6–10 of employment: 15 days of vacation\n\nYear 11 onward: 20 days of vacation.\n\nAccrual is based upon Example Company’s fiscal year (fiscal year not specified in source template). If an employee has not been eligible to earn vacation time during the entire fiscal year, earned vacation time will be appropriately prorated. Once employees enter an eligible employment classification, they begin to accrue vacation according to the above schedule. However, there is a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time ca",
+        "source_type": "internal",
+        "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 30"
+      },
+      {
+        "evidence_id": "E3",
+        "sub_question": "What paid time off policies apply to full-time staff?",
+        "text": "lify for holiday pay, employees must obtain prior approval for use of vacation or sick leave by the Human Resources Manager. Without prior approval, employees must work the last scheduled day immediately preceding, and the first scheduled day immediately following, the holiday to be eligible for pay. If eligible non-exempt employees work on a recognized holiday, they will receive 1.5 times their straight-time rate for the hours worked on the holiday. A paid holiday does not count as a day worked for purposes of overtime compensation unless the employee is required to work that day.\n\nD. Sick Leave Benefits\n\nEligibility\n\nEmployees, including part-time and temporary employees, qualify to accrue paid sick leave under this policy upon the start of their employment or July 1, 2015, whichever is later. In addition, employees may take paid sick leave accrued under this policy if they have worked for Example Company for at least 90 calendar days.\n\nLeave Benefit\n\nEmployees accrue one hour of pai",
+        "source_type": "internal",
+        "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 34"
+      }
+    ],
+    "claims": [
+      {
+        "claim_id": "C1",
+        "text": "Full‑time employees (those regularly working at least 30 hours per week) and their dependents are eligible to participate in Example Company’s medical, dental, and vision insurance plans, subject to the terms and conditions of the agreement between Example Company and the insurance carrier.",
+        "evidence_ids": [
+          "E1"
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "text": "All regular full-time employees are eligible for vacation benefits and accrue vacation days according to the schedule: 10 days through year 5, 15 days for years 6–10, and 20 days from year 11 onward, with a 90‑day waiting period before accrual begins.",
+        "evidence_ids": [
+          "E2"
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "text": "Full‑time employees accrue paid sick leave starting on the later of their hire date or July 1, 2015, and may use it after completing 90 calendar days of employment.",
+        "evidence_ids": [
+          "E3"
+        ]
+      }
+    ],
+    "review_scores": {
+      "coverage": 8,
+      "depth": 8,
+      "coherence": 8
+    },
+    "unsupported_claim_ids": [],
+    "verdict": "approved",
+    "feedback": "",
+    "last_agent": "writer",
+    "next_step": "end",
+    "revision_count": 0,
+    "status": "approved",
+    "report": "- Full‑time employees (those regularly working at least 30 hours per week) and their dependents are eligible to participate in Example Company’s medical, dental, and vision insurance plans, subject to the terms and conditions of the agreement between Example Company and the insurance carrier. [public_counsel_employee_handbook_RAG.txt, chunk 40]\n- All regular full-time employees are eligible for vacation benefits and accrue vacation days according to the schedule: 10 days through year 5, 15 days for years 6–10, and 20 days from year 11 onward, with a 90‑day waiting period before accrual begins. [public_counsel_employee_handbook_RAG.txt, chunk 30]\n- Full‑time employees accrue paid sick leave starting on the later of their hire date or July 1, 2015, and may use it after completing 90 calendar days of employment. [public_counsel_employee_handbook_RAG.txt, chunk 34]",
+    "errors": [],
+    "trace": [
+      "coordinator -> research (running)",
+      "research",
+      "coordinator -> analyzer (running)",
+      "analyzer",
+      "coordinator -> critic (running)",
+      "critic",
+      "coordinator -> writer (approved)",
+      "writer",
+      "coordinator -> end (approved)"
+    ]
+  },
+  {
+    "question": "How are AI agents being used in banking, and what are the risks?",
+    "sub_questions": [
+      "What specific AI agent applications are currently deployed in banking operations?",
+      "How do AI agents improve customer service and operational efficiency in banks?",
+      "What regulatory or compliance considerations affect AI agent deployment in banking?",
+      "What cybersecurity or data privacy risks are associated with AI agents in banking?",
+      "What potential financial or reputational risks do banks face when using AI agents?"
+    ],
+    "source_scope": "web",
+    "findings": [
+      {
+        "evidence_id": "E1",
+        "sub_question": "What specific AI agent applications are currently deployed in banking operations?",
+        "text": "Agentic AI in banking is the use of AI agents that complete banking tasks, such as processing a loan application or moving money, rather than only answering questions. TD Bank Group's first agentic AI model, described in a May 2026 release, automates mortgage and HELOC applications, and Broadridge said its agentic AI, software that \"autonomously analyzes, prioritizes, and resolves operational exceptions,\" was live in capital markets and wealth workflows (TD Bank Group; Broadridge).  \n​ [...] \n# How Are Banks Using AI Agents?\n|  |  |  |  |\n|---|---|---|---|\n| Use case | Example | What the agent does | Source |\n| Lending operations | TD Bank Group | Streamlines mortgage and HELOC applications |  |\n| Operations exceptions | Broadridge | Analyzes and resolves operational exceptions |  |\n| Transactional servicing | Payman AI for banks and credit unions | Runs payments and transfers in chat under policy |  |\n| Agentic commerce standards | Global bank collaboration | Joint principles for trusted agentic commerce |  |",
+        "source_type": "web",
+        "source_reference": "https://eco.com/support/en/articles/18300254-agentic-ai-in-banking-uses-and-controls"
+      },
+      {
+        "evidence_id": "E2",
+        "sub_question": "What specific AI agent applications are currently deployed in banking operations?",
+        "text": "# Agentic AI Use Cases in Banking\n## Real-World Examples of Agentic AI in Banking\n- Fraud Detection and Cybersecurity: JPMorgan Chase and Capital One use AI systems to monitor suspicious transactions, strengthen fraud prevention, and automate cybersecurity operations.\n- AI-Powered Customer Support: Bank of America uses its AI assistant Erica to help customers manage transactions, receive financial guidance, and resolve banking queries in real time. [...] \n- Compliance and Risk Monitoring: HSBC uses AI models for anti-money laundering (AML) monitoring, transaction risk analysis, and regulatory compliance workflows.\n- Financial Research and Automation: Goldman Sachs is investing in AI-powered financial analysis, operational automation, and intelligent workflow management systems. [...] \n- Loan Processing and Banking Workflows: Druid AI helps banks automate loan processing, account opening, and document-heavy financial workflows using autonomous AI agents.\n- Cyber Fraud Detection: The Reserve Bank of India (RBI) deployed MuleHunter.AI to help banks identify mule accounts and prevent cyber fraud activities across financial systems.",
+        "source_type": "web",
+        "source_reference": "https://www.goodcall.com/voice-ai/agentic-ai-use-cases-in-banking"
+      },
+      {
+        "evidence_id": "E3",
+        "sub_question": "What specific AI agent applications are currently deployed in banking operations?",
+        "text": "Several financial institutions and fintech innovators are already piloting or deploying AI agent technologies.\n\nLarge banks have experimented with internal AI agents to optimize back-office operations. These systems assist with tasks like routing customer service inquiries, processing loan reviews, and automating treasury functions. For instance, agents can parse information from emails or forms, extract actionable data, and initiate workflows without waiting for human input. [...] Fintech firms, unencumbered by legacy systems, have integrated agentic AI more aggressively. In payments, startups are deploying intelligent agents that negotiate FX rates, schedule bulk payouts, and reconcile accounts automatically. Some lending platforms use agents to evaluate creditworthiness by synthesizing alternative data sources — social behavior, digital footprints, and real-time business performance metrics.",
+        "source_type": "web",
+        "source_reference": "https://www.finextra.com/blogposting/30841/the-rise-of-ai-agents-in-everyday-banking"
+      },
+      {
+        "evidence_id": "E4",
+        "sub_question": "How do AI agents improve customer service and operational efficiency in banks?",
+        "text": "# 1. The Role of AI Agents in Banking Customer Service\nA well-designed AI agent can handle up to 80% of customer inquiries, significantly reducing the workload on human agents. This allows banks to allocate their resources more effectively, ensuring that complex or sensitive matters receive the attention they deserve. By handling routine tasks and inquiries, AI agents help improve response times, enhance efficiency, and reduce operational costs. [...] \n# 2. Faster, More Efficient Service\nFor example, a customer with a question about their recent transaction can simply type the query into the bank’s chatbot, which will provide an answer within seconds. This is particularly beneficial for simple inquiries, such as balance checks or transaction histories, which are common in banking. By automating these tasks, AI agents reduce wait times and allow human agents to focus on more complex issues that require a personal touch. [...] \n# 4. Cost-Effective Operations\nBy automating routine tasks and inquiries, AI agents reduce the need for large customer service teams. This allows banks to cut down on operational costs while still maintaining high levels of customer service. In addition, AI agents can scale effortlessly, meaning that during periods of high demand (such as during a system outage or a product launch), they can handle an increased volume of inquiries without the need for additional staff.",
+        "source_type": "web",
+        "source_reference": "https://trooya.com/blog/2024/09/12/revolutionizing-banking-customer-service-ai-agents"
+      },
+      {
+        "evidence_id": "E5",
+        "sub_question": "How do AI agents improve customer service and operational efficiency in banks?",
+        "text": "# The Role of AI Agents in Enhancing Customer Service in Banking\n## How AI Agents Are Transforming Customer Service in Banking\nAI Agents provide real-time assistance across multiple platforms, including websites, mobile apps, and messaging services. These AI Agents handle:\n\n• Balanced inquiries\n\n• Transaction history checks\n\n• Account updates\n\n• Frequently asked questions\n\nStudies show that AI agents can reduce response times by up to 80%, enabling customers to receive instant support.\n2. Personalized Banking Experiences [...] \nAI Agents streamline routine banking processes such as:\n\n• Loan application processing\n\n• Form submissions\n\n• Fraud detection and security checks\n\nBy automating these tasks, AI reduces operational costs by up to 40% while allowing human agents to focus on high-value interactions.\n5. Fraud Detection and Security Enhancements [...] \n## Key Benefits of AI Agent Integration in Banking\n- Enhanced Efficiency: AI agents reduce response times by up to 80% and operational costs by 40%.\n- Round-the-Clock Support: 24/7 AI Agents ensure uninterrupted service availability.\n- Improved Customer Engagement: Proactive AI interactions boost satisfaction and loyalty by 20-30%.\n- Scalability: AI agents can handle high volumes of inquiries simultaneously without compromising service quality.",
+        "source_type": "web",
+        "source_reference": "https://www.achalasolutions.com/post/the-role-of-ai-agents-in-enhancing-customer-service-in-banking"
+      },
+      {
+        "evidence_id": "E6",
+        "sub_question": "How do AI agents improve customer service and operational efficiency in banks?",
+        "text": "# Key Benefits of AI Agents in Banking\nAI agents continuously analyses behavioural patterns. It flags anomalies in real-time, alerts customers instantly, and can even take automatic actions like freezing suspicious transactions, enhancing both trust and safety.\n- Operational Efficiency and Cost Reduction\nBy automating routine tasks, balance checks, password resets, dispute management, AI agents lower the cost-to-serve while improving service quality.\n- Hyper-personalization",
+        "source_type": "web",
+        "source_reference": "https://newgensoft.com/resources/blog/how-ai-agents-are-enhancing-customer-experience-in-banking"
+      }
+    ],
+    "claims": [],
+    "review_scores": {},
+    "unsupported_claim_ids": [],
+    "verdict": "",
+    "feedback": "",
+    "last_agent": "analyzer",
+    "next_step": "end",
+    "revision_count": 0,
+    "status": "failed",
+    "report": "The run stopped because an agent failed. See errors.",
+    "errors": [
+      "research: 'What regulatory or compliance considerations affect AI agent deployment in banking?': RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kpxcax0henyrtacp5h56zn2n` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+      "research: 'What cybersecurity or data privacy risks are associated with AI agents in banking?': RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kpxcax0henyrtacp5h56zn2n` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+      "research: 'What potential financial or reputational risks do banks face when using AI agents?': RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kpxcax0henyrtacp5h56zn2n` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+      "analyzer: ValueError: no usable claims. First problem: analyzer: no claim for 'What specific AI agent applications are currently deployed in banking operations?': Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kpxcax0henyrtacp5h56zn2n` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}"
+    ],
+    "trace": [
+      "coordinator -> research (running)",
+      "research",
+      "coordinator -> analyzer (running)",
+      "analyzer FAILED",
+      "coordinator -> end (failed)"
+    ]
+  }
+]
