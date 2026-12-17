@@ -1,0 +1,104 @@
+{
+  "question": "What benefits does our employee handbook give full-time staff?",
+  "sub_questions": [
+    "What health insurance benefits are provided to full-time staff?",
+    "What retirement plan options are available to full-time employees?",
+    "What paid time off policies apply to full-time staff?",
+    "What professional development opportunities are offered to full-time employees?",
+    "What other perks or benefits are listed for full-time staff?"
+  ],
+  "source_scope": "internal",
+  "findings": [
+    {
+      "evidence_id": "E1",
+      "sub_question": "What health insurance benefits are provided to full-time staff?",
+      "text": "r injuries that occur during an employee’s voluntary participation in any off-duty recreational, social, or athletic activity sponsored by\n\nExample Company.\n\nF. Health Insurance\n\nAll employees classified by Example Company as regularly working at least 30 hours per week and their dependents currently are eligible to participate in Example Company’s medical, dental, and vision insurance plans starting the eligibility date defined by the plan (eligibility start date not specified in source template). Eligible employees may participate in the health insurance plan subject to all terms and conditions of the agreement between Example Company and the insurance carrier. Contact the Human Resources Manager for more information about health insurance benefits.\n\nG. Jury and Witness Duty\n\nExample Company will provide employees time off to serve, as required by law, on a jury, with reasonable advance notice. Example Company will also provide employees with time off to appear in court as a witness to comply with a valid subpoena or other court order or to obtain any relief to help ensure the health, safety or welfare of a domestic violence victim or his or her child. Of course, employees are expected to report for work whenever the court schedule permits. Regular, full-time employees who have completed a minimum of 90 calendar days of employment with Example Company will be granted paid lea",
+      "source_type": "internal",
+      "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 40"
+    },
+    {
+      "evidence_id": "E2",
+      "sub_question": "What paid time off policies apply to full-time staff?",
+      "text": "ation plan to provide eligible employees time off with pay so that they may be free from their regular duties for a period of rest and relaxation without loss of pay or benefits.\n\n1. Eligibility\n\nAll regular full-time employees are eligible for vacation benefits.\n\n2. Accrual\n\nEligible employees accrue vacation in accordance with the following schedule:\n\nVacation Accrual Policy\n\nThrough year 5 of employment: 10 days of vacation\n\nYears 6–10 of employment: 15 days of vacation\n\nYear 11 onward: 20 days of vacation.\n\nAccrual is based upon Example Company’s fiscal year (fiscal year not specified in source template). If an employee has not been eligible to earn vacation time during the entire fiscal year, earned vacation time will be appropriately prorated. Once employees enter an eligible employment classification, they begin to accrue vacation according to the above schedule. However, there is a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time can be used.\n\n3. Administration\n\nUse of vacation time: Vacation requests must be approved by the employee’s immediate supervisor and the Human Resources Manager. Requests should be submitted in advance (advance-notice period not specified in source template). All requests will be reviewed based on a number of factors, including business needs and staffing requirements. Non-exempt employees can use p",
+      "source_type": "internal",
+      "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 30"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s medical insurance plan.",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "text": "Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s dental insurance plan.",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "text": "Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s vision insurance plan.",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "text": "All regular full‑time employees are eligible for vacation benefits.",
+      "evidence_ids": [
+        "E2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "text": "Eligible employees accrue vacation days as follows: 10 days per fiscal year through year 5 of employment, 15 days per fiscal year for years 6–10, and 20 days per fiscal year for year 11 onward.",
+      "evidence_ids": [
+        "E2"
+      ]
+    },
+    {
+      "claim_id": "C6",
+      "text": "Vacation time cannot be used until a waiting period of 90 calendar days from the date of hire or eligibility has elapsed.",
+      "evidence_ids": [
+        "E2"
+      ]
+    },
+    {
+      "claim_id": "C7",
+      "text": "Vacation requests must be approved by the employee’s immediate supervisor and the Human Resources Manager, and must be submitted in advance.",
+      "evidence_ids": [
+        "E2"
+      ]
+    }
+  ],
+  "review_scores": {
+    "coverage": 10,
+    "depth": 10,
+    "coherence": 10
+  },
+  "unsupported_claim_ids": [],
+  "rejected_texts": [],
+  "verdict": "approved",
+  "feedback": "",
+  "last_agent": "writer",
+  "next_step": "end",
+  "revision_count": 0,
+  "status": "approved",
+  "report": "# What benefits does our employee handbook give full-time staff?\n\nStatus: approved | Sources searched: internal\n\n## Summary\n- Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s medical insurance plan. [1]\n- Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s dental insurance plan. [1]\n- All regular full‑time employees are eligible for vacation benefits. [2]\n\n## Detailed findings\n\n### What health insurance benefits are provided to full-time staff?\n- Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s medical insurance plan. [1]\n- Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s dental insurance plan. [1]\n- Full‑time employees who regularly work at least 30 hours per week are eligible to participate in Example Company’s vision insurance plan. [1]\n\n### What retirement plan options are available to full-time employees?\nNo checked finding for this question.\n\n### What paid time off policies apply to full-time staff?\n- All regular full‑time employees are eligible for vacation benefits. [2]\n- Eligible employees accrue vacation days as follows: 10 days per fiscal year through year 5 of employment, 15 days per fiscal year for years 6–10, and 20 days per fiscal year for year 11 onward. [2]\n- Vacation time cannot be used until a waiting period of 90 calendar days from the date of hire or eligibility has elapsed. [2]\n- Vacation requests must be approved by the employee’s immediate supervisor and the Human Resources Manager, and must be submitted in advance. [2]\n\n### What professional development opportunities are offered to full-time employees?\nNo checked finding for this question.\n\n### What other perks or benefits are listed for full-time staff?\nNo checked finding for this question.\n\n## Limitations\n- 3 question(s) have no checked finding. This does not prove the information does not exist.\n- Claims were checked by a language model, which can make mistakes.\n\n## Sources\n1. public_counsel_employee_handbook_RAG.txt, chunk 40\n2. public_counsel_employee_handbook_RAG.txt, chunk 30",
+  "errors": [],
+  "trace": [
+    "coordinator -> research (running)",
+    "research",
+    "coordinator -> analyzer (running)",
+    "analyzer",
+    "coordinator -> critic (running)",
+    "critic",
+    "coordinator -> writer (approved)",
+    "writer",
+    "coordinator -> end (approved)"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "question": "What benefits does our employee handbook give full-time staff?",
+  "sub_questions": [
+    "What health insurance benefits are provided to full-time staff?",
+    "What retirement plan options are available to full-time employees?",
+    "What paid time off policies apply to full-time staff?",
+    "What professional development opportunities are offered to full-time employees?",
+    "What other perks or benefits are listed for full-time staff?"
+  ],
+  "source_scope": "internal",
+  "findings": [
+    {
+      "evidence_id": "E1",
+      "sub_question": "What health insurance benefits are provided to full-time staff?",
+      "text": "r injuries that occur during an employee’s voluntary participation in any off-duty recreational, social, or athletic activity sponsored by\n\nExample Company.\n\nF. Health Insurance\n\nAll employees classified by Example Company as regularly working at least 30 hours per week and their dependents currently are eligible to participate in Example Company’s medical, dental, and vision insurance plans starting the eligibility date defined by the plan (eligibility start date not specified in source template). Eligible employees may participate in the health insurance plan subject to all terms and conditions of the agreement between Example Company and the insurance carrier. Contact the Human Resources Manager for more information about health insurance benefits.\n\nG. Jury and Witness Duty\n\nExample Company will provide employees time off to serve, as required by law, on a jury, with reasonable advance notice. Example Company will also provide employees with time off to appear in court as a witness ",
+      "source_type": "internal",
+      "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 40"
+    },
+    {
+      "evidence_id": "E2",
+      "sub_question": "What paid time off policies apply to full-time staff?",
+      "text": "ation plan to provide eligible employees time off with pay so that they may be free from their regular duties for a period of rest and relaxation without loss of pay or benefits.\n\n1. Eligibility\n\nAll regular full-time employees are eligible for vacation benefits.\n\n2. Accrual\n\nEligible employees accrue vacation in accordance with the following schedule:\n\nVacation Accrual Policy\n\nThrough year 5 of employment: 10 days of vacation\n\nYears 6–10 of employment: 15 days of vacation\n\nYear 11 onward: 20 days of vacation.\n\nAccrual is based upon Example Company’s fiscal year (fiscal year not specified in source template). If an employee has not been eligible to earn vacation time during the entire fiscal year, earned vacation time will be appropriately prorated. Once employees enter an eligible employment classification, they begin to accrue vacation according to the above schedule. However, there is a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time ca",
+      "source_type": "internal",
+      "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 30"
+    },
+    {
+      "evidence_id": "E3",
+      "sub_question": "What paid time off policies apply to full-time staff?",
+      "text": "lify for holiday pay, employees must obtain prior approval for use of vacation or sick leave by the Human Resources Manager. Without prior approval, employees must work the last scheduled day immediately preceding, and the first scheduled day immediately following, the holiday to be eligible for pay. If eligible non-exempt employees work on a recognized holiday, they will receive 1.5 times their straight-time rate for the hours worked on the holiday. A paid holiday does not count as a day worked for purposes of overtime compensation unless the employee is required to work that day.\n\nD. Sick Leave Benefits\n\nEligibility\n\nEmployees, including part-time and temporary employees, qualify to accrue paid sick leave under this policy upon the start of their employment or July 1, 2015, whichever is later. In addition, employees may take paid sick leave accrued under this policy if they have worked for Example Company for at least 90 calendar days.\n\nLeave Benefit\n\nEmployees accrue one hour of pai",
+      "source_type": "internal",
+      "source_reference": "public_counsel_employee_handbook_RAG.txt, chunk 34"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "Full‑time employees (those regularly working at least 30 hours per week) and their dependents are eligible to participate in Example Company’s medical, dental, and vision insurance plans, subject to the terms and conditions of the agreement between Example Company and the insurance carrier.",
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "text": "All regular full‑time employees are eligible for vacation benefits and accrue vacation days according to the schedule: 10 days through year 5, 15 days for years 6–10, and 20 days from year 11 onward, with a 90‑day waiting period before accrual begins.",
+      "evidence_ids": [
+        "E2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "text": "All employees, including full‑time staff, accrue paid sick leave starting at employment or July 1, 2015 (whichever is later) and may use it after 90 calendar days of service.",
+      "evidence_ids": [
+        "E3"
+      ]
+    }
+  ],
+  "review_scores": {
+    "coverage": 10,
+    "depth": 10,
+    "coherence": 10
+  },
+  "unsupported_claim_ids": [
+    "C2"
+  ],
+  "verdict": "weak_analysis",
+  "feedback": "C2 (All regular full‑time employees are eligible for vacation benefits and accrue vacation days according to the schedule: 10 days through year 5, 15 days for years 6–10, and 20 days from year 11 onward, with a 90‑day waiting period before accrual begins.): the supporting quote is not in the cited evidence",
+  "last_agent": "writer",
+  "next_step": "end",
+  "revision_count": 2,
+  "status": "needs_manual_review",
+  "report": "# What benefits does our employee handbook give full-time staff?\n\nStatus: needs_manual_review | Sources searched: internal\n\n## Summary\n- Full‑time employees (those regularly working at least 30 hours per week) and their dependents are eligible to participate in Example Company’s medical, dental, and vision insurance plans, subject to the terms and conditions of the agreement between Example Company and the insurance carrier. [1]\n- All employees, including full‑time staff, accrue paid sick leave starting at employment or July 1, 2015 (whichever is later) and may use it after 90 calendar days of service. [2]\n\n## Detailed findings\n\n### What health insurance benefits are provided to full-time staff?\n- Full‑time employees (those regularly working at least 30 hours per week) and their dependents are eligible to participate in Example Company’s medical, dental, and vision insurance plans, subject to the terms and conditions of the agreement between Example Company and the insurance carrier. [1]\n\n### What retirement plan options are available to full-time employees?\nNo checked finding for this question.\n\n### What paid time off policies apply to full-time staff?\n- All employees, including full‑time staff, accrue paid sick leave starting at employment or July 1, 2015 (whichever is later) and may use it after 90 calendar days of service. [2]\n\n### What professional development opportunities are offered to full-time employees?\nNo checked finding for this question.\n\n### What other perks or benefits are listed for full-time staff?\nNo checked finding for this question.\n\n## Limitations\n- **Needs manual review.** Open problems: C2 (All regular full‑time employees are eligible for vacation benefits and accrue vacation days according to the schedule: 10 days through year 5, 15 days for years 6–10, and 20 days from year 11 onward, with a 90‑day waiting period before accrual begins.): the supporting quote is not in the cited evidence\n- 1 claim(s) failed the check and were left out.\n- 3 question(s) have no checked finding. This does not prove the information does not exist.\n- Claims were checked by a language model, which can make mistakes.\n\n## Sources\n1. public_counsel_employee_handbook_RAG.txt, chunk 40\n2. public_counsel_employee_handbook_RAG.txt, chunk 34",
+  "errors": [],
+  "trace": [
+    "coordinator -> research (running)",
+    "research",
+    "coordinator -> analyzer (running)",
+    "analyzer",
+    "coordinator -> critic (running)",
+    "critic",
+    "coordinator -> analyzer (running)",
+    "analyzer",
+    "coordinator -> critic (running)",
+    "critic",
+    "coordinator -> analyzer (running)",
+    "analyzer",
+    "coordinator -> critic (running)",
+    "critic",
+    "coordinator -> writer (needs_manual_review)",
+    "writer",
+    "coordinator -> end (needs_manual_review)"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "question": "What benefits does our employee handbook give full-time staff?",
+  "sub_questions": [
+    "What health insurance options are listed for full-time employees in the handbook?",
+    "What retirement plan contributions are specified for full-time staff?",
+    "What paid time off policies apply to full-time employees?",
+    "What professional development or training benefits are offered to full-time staff?",
+    "What employee wellness or support programs are included for full-time employees?"
+  ],
+  "source_scope": "internal",
+  "findings": [],
+  "claims": [],
+  "review_scores": {},
+  "unsupported_claim_ids": [],
+  "rejected_texts": [],
+  "verdict": "",
+  "feedback": "",
+  "last_agent": "research",
+  "next_step": "end",
+  "revision_count": 0,
+  "status": "failed",
+  "report": "The run stopped because an agent failed. See errors.",
+  "errors": [
+    "research: RuntimeError: every search failed. First error: research: 'What health insurance options are listed for full-time employees in the handbook?': URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+  ],
+  "trace": [
+    "coordinator -> research (running)",
+    "research FAILED",
+    "coordinator -> end (failed)"
+  ]
+}
