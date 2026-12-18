@@ -157,15 +157,6 @@ docker run --env-file .env -e RAG_URL=http://host.docker.internal:8000 -p 8001:8
 - Inside a container `127.0.0.1` is the container itself, so `RAG_URL` must point at the host.
 - Runs as a non-root user, has no secrets baked in, and has a `HEALTHCHECK` on `/health` (`docker ps` should show `healthy`).
 
-## Monitoring
-
-`GET /health`, the Docker `HEALTHCHECK`, and `logs/app.log`. Counters are in memory and reset on restart.
-
-## Publishing
-
-Copy only the finished `Day-24` folder into `AI ML Internship Git`, next to its `Day-23`. Before
-pushing, run `git status` and confirm `.env` and `logs/` are not listed.
-
 ## Known limitations
 
 See [docs/production_readiness_report.md](docs/production_readiness_report.md).
