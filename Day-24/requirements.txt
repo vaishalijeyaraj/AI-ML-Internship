@@ -1,0 +1,3 @@
+-r ../Day-23/requirements.txt
+fastapi
+uvicorn

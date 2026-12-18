@@ -1,0 +1,9 @@
+[run]
+data_file = .coverage
+omit =
+    tests/*
+    conftest.py
+    */Day-23/test_live_*.py
+    */Day-23/phase0_check.py
+    */Day-23/run_*.py
+    */Day-23/research_tests.py
