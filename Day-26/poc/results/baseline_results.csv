@@ -1,0 +1,379 @@
+﻿id,answerable,question,expected_answer,answer,refused,evidence_rank,phrase_rank,supported_manual,retrieval_s,llm_s,error,chunks
+Q1,True,How long do new employees wait before they can use vacation time?,90 calendar days from date of hire or eligibility.,90 calendar days.,False,1,1,,0.018,0.826,," a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time can be used.
+
+3. Administration
+
+Use of vacation time: Vacation requests must be approved by the employee’s immediate supervisor and the Human Resources Manager. Requests should be submitted in advance (advance-notice period not specified in source template). All requests will be reviewed based on a number of factors, including business needs and staffing requirements. Non-exempt employees can use paid vacation time in minimum increments of one hour. Exempt employees can use paid vacation time in minimum increments of one day. Accumulating Vacation: Employees are encouraged to use available paid vacation time for rest and relaxation. In the event that accrued vacation is not used by the end of the benefit year, employees may carry unused time forward to the next benefit year. The total amount of accrued vacation time may not exceed twice the annual vacation allotment. Once an employee has 
+---
+ation plan to provide eligible employees time off with pay so that they may be free from their regular duties for a period of rest and relaxation without loss of pay or benefits.
+
+1. Eligibility
+
+All regular full-time employees are eligible for vacation benefits.
+
+2. Accrual
+
+Eligible employees accrue vacation in accordance with the following schedule:
+
+Vacation Accrual Policy
+
+Through year 5 of employment: 10 days of vacation
+
+Years 6–10 of employment: 15 days of vacation
+
+Year 11 onward: 20 days of vacation.
+
+Accrual is based upon Example Company’s fiscal year (fiscal year not specified in source template). If an employee has not been eligible to earn vacation time during the entire fiscal year, earned vacation time will be appropriately prorated. Once employees enter an eligible employment classification, they begin to accrue vacation according to the above schedule. However, there is a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time ca
+---
+lify for holiday pay, employees must obtain prior approval for use of vacation or sick leave by the Human Resources Manager. Without prior approval, employees must work the last scheduled day immediately preceding, and the first scheduled day immediately following, the holiday to be eligible for pay. If eligible non-exempt employees work on a recognized holiday, they will receive 1.5 times their straight-time rate for the hours worked on the holiday. A paid holiday does not count as a day worked for purposes of overtime compensation unless the employee is required to work that day.
+
+D. Sick Leave Benefits
+
+Eligibility
+
+Employees, including part-time and temporary employees, qualify to accrue paid sick leave under this policy upon the start of their employment or July 1, 2015, whichever is later. In addition, employees may take paid sick leave accrued under this policy if they have worked for Example Company for at least 90 calendar days.
+
+Leave Benefit
+
+Employees accrue one hour of pai"
+Q2,True,How much paid sick leave do employees earn for the hours they work?,One hour for every 30 hours worked.,One hour of paid sick leave for every 30 hours worked.,False,1,1,,0.016,0.669,," for Example Company for at least 90 calendar days.
+
+Leave Benefit
+
+Employees accrue one hour of paid sick leave for every 30 hours of work performed. Employees may not accrue more than 48 hours or six regularly-scheduled workdays of paid sick leave, whichever is greater, at any given time. Employees who reach the applicable cap will cease to accrue further paid sick leave hours until paid sick leave is used, at which point the employee will continue to accrue additional paid sick leave up to the cap. Paid sick leave not used in a year otherwise carries over from year to year. (An alternative sick-leave accrual rule appears in the source template; the specific rule adopted here is not specified in source.)xx
+
+Leave Usage
+
+Employees may upon oral or written request take the greater of 24 hours or three regularly scheduled workdays’ worth of paid sick leave per leave year for any of the qualifying reasons discussed below. For the purposes of this policy, the leave year is the employee’s 
+---
+lify for holiday pay, employees must obtain prior approval for use of vacation or sick leave by the Human Resources Manager. Without prior approval, employees must work the last scheduled day immediately preceding, and the first scheduled day immediately following, the holiday to be eligible for pay. If eligible non-exempt employees work on a recognized holiday, they will receive 1.5 times their straight-time rate for the hours worked on the holiday. A paid holiday does not count as a day worked for purposes of overtime compensation unless the employee is required to work that day.
+
+D. Sick Leave Benefits
+
+Eligibility
+
+Employees, including part-time and temporary employees, qualify to accrue paid sick leave under this policy upon the start of their employment or July 1, 2015, whichever is later. In addition, employees may take paid sick leave accrued under this policy if they have worked for Example Company for at least 90 calendar days.
+
+Leave Benefit
+
+Employees accrue one hour of pai
+---
+ violence, sexual assault, or stalking also may use paid sick leave for treatment, assistance, and other purposes authorized by law. Employees using paid sick leave must do so in minimum increments of two hours. Employees will be paid for sick leave not later than the payday for the next regular payroll period after the sick leave was taken. Finally, an employee will not be required to search for or find a replacement if the employee is taking paid sick leave under this policy.
+
+Compensation For Sick Leave
+
+Paid sick days ordinarily are paid at the employee’s normal rate of pay earned during regular work hours, unless otherwise required by law. Accrued, unused paid sick leave is not paid out upon termination or resignation. However, employees separating from employment who are rehired within one year from the date of separation will have their previously accrued and unused paid sick days reinstated. The employee also will begin accruing paid sick leave upon re-hire (assuming the employ"
+Q3,True,How many days of paid bereavement leave does a regular full-time employee get?,Up to 4 days.,Up to 4 days.,False,1,1,,0.025,0.653,,"tary leave of absence will be granted to employees who are absent from work because of service in the U.S. uniformed services in accordance with the Uniformed Services Employment and Reemployment Rights Act (USERRA). Advance notice of military service is required, unless military necessity prevents such notice or it is otherwise impossible or unreasonable. Please see Human Resources Manager as soon as you become aware of the need to take a leave. Employees returning from military leave will be reinstated into their former position or into another position of equal pay and status, consistent with applicable laws.
+
+L. Bereavement Leave
+
+Employees who wish to take time off due to the death of an immediate family member should notify their supervisor. Up to 4 days paid bereavement leave will be provided to regular, full-time employees. All other employees may request up to 3 days off without pay for bereavement leave. For purposes of this policy only, Example Company defines “immediate fam
+---
+ for Example Company for at least 90 calendar days.
+
+Leave Benefit
+
+Employees accrue one hour of paid sick leave for every 30 hours of work performed. Employees may not accrue more than 48 hours or six regularly-scheduled workdays of paid sick leave, whichever is greater, at any given time. Employees who reach the applicable cap will cease to accrue further paid sick leave hours until paid sick leave is used, at which point the employee will continue to accrue additional paid sick leave up to the cap. Paid sick leave not used in a year otherwise carries over from year to year. (An alternative sick-leave accrual rule appears in the source template; the specific rule adopted here is not specified in source.)xx
+
+Leave Usage
+
+Employees may upon oral or written request take the greater of 24 hours or three regularly scheduled workdays’ worth of paid sick leave per leave year for any of the qualifying reasons discussed below. For the purposes of this policy, the leave year is the employee’s 
+---
+e notice. Example Company will also provide employees with time off to appear in court as a witness to comply with a valid subpoena or other court order or to obtain any relief to help ensure the health, safety or welfare of a domestic violence victim or his or her child. Of course, employees are expected to report for work whenever the court schedule permits. Regular, full-time employees who have completed a minimum of 90 calendar days of employment with Example Company will be granted paid leave of up to a specified number of working days per year (number of days not specified in source template) for the purposes of fulfilling jury duty. Jury duty pay will be calculated at the employee’s base pay rate times the number of hours the employee would otherwise have worked on the day of absence. Leave taken for any jury duty that extends beyond the paid period, or leave taken to appear as a witness, is unpaid. However, employees may elect to substitute available paid vacation time during a"
+Q4,True,How much paid time off can an employee get to vote?,"Up to 2 hours, if their schedule prevents voting outside work hours.",Up to 2 hours.,False,1,1,,0.023,0.633,," pay for bereavement leave. For purposes of this policy only, Example Company defines “immediate family” as the employee’s spouse, domestic partner, parent, child, sibling; the employee’s spouse’s parent, child or sibling; the employee’s child’s spouse; grandparents or grandchildren.
+
+M. Time Off To Vote
+
+Example Company encourages employees to fulfill their civic responsibilities by participating in elections. Generally, employees are able to find time to vote either before or after their regular work schedule. If employees’ schedules prohibit them to vote in an election during their nonworking hours, Example Company will grant up to 2 hours of paid time off to vote. Employees should request time off to vote from their supervisor at least two working days prior to the election day. Advance notice is required so that the necessary time off can be scheduled at the beginning or end of the work shift, whichever provides the least disruption to the normal work schedule. Employees must subm
+---
+work shift, whichever provides the least disruption to the normal work schedule. Employees must submit a voter’s receipt on the first working day following the election to qualify for paid time off.
+
+N. Time Off for School Activities/Suspension
+
+If an employee gives Example Company reasonable advance notice, he or she will be given up to 40 hours of time off without pay to attend to the following child-related activities: (a) up to 8 hours in a month to find, enroll, or reenroll a child in a school or with a licensed child care provider, or to participate in activities of the school or licensed child care provider, or (b) to address a child care provider or school emergency. An employee will also be given time off without pay to appear at the school of the employee’s child(ren) when the employee is required to do so by the school because a child has been suspended. If the employee is granted time off under this policy, he or she may be asked to provide Example Company with documentatio
+---
+e notice. Example Company will also provide employees with time off to appear in court as a witness to comply with a valid subpoena or other court order or to obtain any relief to help ensure the health, safety or welfare of a domestic violence victim or his or her child. Of course, employees are expected to report for work whenever the court schedule permits. Regular, full-time employees who have completed a minimum of 90 calendar days of employment with Example Company will be granted paid leave of up to a specified number of working days per year (number of days not specified in source template) for the purposes of fulfilling jury duty. Jury duty pay will be calculated at the employee’s base pay rate times the number of hours the employee would otherwise have worked on the day of absence. Leave taken for any jury duty that extends beyond the paid period, or leave taken to appear as a witness, is unpaid. However, employees may elect to substitute available paid vacation time during a"
+Q5,True,How much notice is needed for foreseeable family care or medical leave?,30 calendar days.,30 calendar days.,False,2,2,,0.023,0.667,," leaves taken for other qualifying family care or medical purposes will be treated like other unpaid personal leaves offered by Example Company. Under any circumstances, however, leave taken for family care or medical leave or military family leave will not be treated as a break in service and will not result in the loss of seniority—even if other paid or unpaid leaves count as a break in service or result in a loss of seniority, or for layoffs, recalls, promotions, job assignments, or seniority-related benefits. Nor will the use of family care, medical, or military family leave result in the loss of any employment benefit that accrued prior to the start of an employee’s leave.
+
+8. Notice Requirements/Request for Leave
+
+Employees must notify Example Company’s of their request for family care, medical, military exigency, or military caregiver leave as soon as they are aware of the need for such leave. For foreseeable family care or medical leave, the employee must provide 30 calendar da
+---
+r such leave. For foreseeable family care or medical leave, the employee must provide 30 calendar days’ advance notice to Example Company of the need for leave. For events that are unforeseeable 30 days in advance, the employee must notify Example Company as soon as is practicable and generally must comply with Example Company’s normal call-in or notice procedures. If the leave is requested in connection with a planned, nonemergency medical treatment, the employee must make an attempt to schedule such treatment so as to avoid unduly disrupting Example Company’s operations, and may be requested to reschedule the treatment so as to minimize disruption of Example Company’s business. If an employee fails to provide the requisite 30-day advance notice for foreseeable events without any reasonable excuse for the delay, Example Company reserves the right to delay the taking of the leave until at least 30 days after the date the employee provides notice of the need for family care or medical l
+---
+t least 30 days after the date the employee provides notice of the need for family care or medical leave. All requests for family care or medical leave should include enough information to make Example Company aware that the employee needs qualifying leave, and the anticipated timing and duration of the leave, if known. Sufficient information may include that the employee is unable to perform job functions, the family member is unable to perform daily activities, the need for hospitalization or continuing treatment by a health care provider, or circumstances supporting the need for leave. Employees also must inform Example Company if the requested leave is for a reason for which FMLA leave was previously taken or certified. Any requests for extensions of leave under this policy must be received as soon as is practicable and must include the revised anticipated date(s) and duration of the leave. To the extent permitted by law, Example Company reserves the right to deny requests for exte"
+Q6,True,When does a non-exempt employee earn double pay for overtime?,"Beyond 12 hours in a workday, and beyond 8 hours on the seventh consecutive day of a workweek.","Double‑time overtime is paid when a non‑exempt employee works:
+
+* more than **12 hours in a single workday**, or  
+* more than **8 hours on the seventh consecutive day of work** in a week.",False,2,2,,0.023,0.748,,"manager, you must contact the Human Resources Department or a designated member of senior management immediately so this issue can be addressed.
+
+D. Overtime
+
+Non-exempt employees may occasionally be asked to work beyond their normally scheduled hours. Example Company will provide overtime pay for overtime work in accordance with the requirements of state and federal law. Although an attempt will be made to give nonexempt employees advance notice of working overtime when it is feasible to do so, this is not always possible. Non-exempt employees may not work overtime without their supervisor’s prior written approval (absent an emergency). All non-exempt employees who work more than eight (8) hours in one workday or more than forty (40) hours in one workweek will receive overtime pay computed as follows: (1) Overtime at the rate of 1½ times the employee’s regular rate of pay for all hours worked in excess of forty (40) in any one workweek. (2) Overtime at the rate of 1½ times the employe
+---
+worked in excess of forty (40) in any one workweek. (2) Overtime at the rate of 1½ times the employee’s regular rate of pay for the hours worked in excess of eight (8) hours in any one workday up to twelve (12) hours, and for the first eight (8) hours worked on the seventh consecutive day of work in any one workweek. (3) Overtime at the rate of double the employee’s regular rate of pay for all hours worked in excess of twelve (12) in one workday, and for all hours worked in excess of eight (8) on the seventh consecutive day of work in any one workweek. Only those hours that are actually worked are counted to determine an employee’s overtime pay. Paid or unpaid time off is not counted as hours worked for purposes of determining an employee’s eligibility for overtime pay. Compensated holidays, for example, are not hours worked and therefore are not counted in making overtime calculations unless the employee actually worked on the holiday.
+
+V.
+
+BENEFITS AND LEAVES OF ABSENCE
+
+This section
+---
+lify for holiday pay, employees must obtain prior approval for use of vacation or sick leave by the Human Resources Manager. Without prior approval, employees must work the last scheduled day immediately preceding, and the first scheduled day immediately following, the holiday to be eligible for pay. If eligible non-exempt employees work on a recognized holiday, they will receive 1.5 times their straight-time rate for the hours worked on the holiday. A paid holiday does not count as a day worked for purposes of overtime compensation unless the employee is required to work that day.
+
+D. Sick Leave Benefits
+
+Eligibility
+
+Employees, including part-time and temporary employees, qualify to accrue paid sick leave under this policy upon the start of their employment or July 1, 2015, whichever is later. In addition, employees may take paid sick leave accrued under this policy if they have worked for Example Company for at least 90 calendar days.
+
+Leave Benefit
+
+Employees accrue one hour of pai"
+Q7,True,What happens to unused vacation when employment ends?,"All accrued, unused vacation is paid out.",They will be paid for all accrued but unused vacation.,False,1,1,,0.012,0.689,,"t of accrued vacation time may not exceed twice the annual vacation allotment. Once an employee has reached this cap, all further accruals will cease. Vacation accruals will recommence after the employee has taken vacation and the accrued vacation has dropped below the cap. Vacation Pay: Vacation pay shall be based on the employee’s regular base rate and working schedule, exclusive of overtime. No employee will receive pay in lieu of vacation, except on termination of employment, as discussed below. Vacation Pay on Termination: On termination of employment, each employee will be paid for all accrued but unused vacation. Holiday within a Vacation Period: A holiday which falls within a vacation period will be treated as a holiday and not as a day of vacation taken.
+
+C. Holidays
+
+Example Company will grant paid holidays to all eligible employees on the holidays listed below. All employees who would be normally scheduled to work on the below holidays, will be given the day off with pay.
+
+•
+---
+ation plan to provide eligible employees time off with pay so that they may be free from their regular duties for a period of rest and relaxation without loss of pay or benefits.
+
+1. Eligibility
+
+All regular full-time employees are eligible for vacation benefits.
+
+2. Accrual
+
+Eligible employees accrue vacation in accordance with the following schedule:
+
+Vacation Accrual Policy
+
+Through year 5 of employment: 10 days of vacation
+
+Years 6–10 of employment: 15 days of vacation
+
+Year 11 onward: 20 days of vacation.
+
+Accrual is based upon Example Company’s fiscal year (fiscal year not specified in source template). If an employee has not been eligible to earn vacation time during the entire fiscal year, earned vacation time will be appropriately prorated. Once employees enter an eligible employment classification, they begin to accrue vacation according to the above schedule. However, there is a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time ca
+---
+d but unused vacation before the employee will be eligible to receive PFL.
+
+7. Leave’s Effect on Benefits
+
+During an employee’s family care, medical, and military family leave, Example Company will continue to pay for the employee’s participation in Example Company group health plans, to the same extent and under the same terms and conditions as would apply had the employee not taken leave. Thus, the employee must continue to pay his or her share of the health plan premiums during the leave. If paid leave is substituted for the unpaid leave, such payments will be deducted from the employee’s pay through the regular payroll deductions. Otherwise, the employee must make arrangements with Example Company for the payment of such premiums. If the employee fails to pay his or her share of the premiums during leave, or if the employee fails to return from the leave at the expiration of 12 weeks for a reason other than the recurrence, continuation, or onset of a serious health condition for wh"
+Q8,True,What information does the company disclose in a reference for a former employee?,Dates of employment and title of the last position held.,"The company discloses only the dates of employment and the title of the last position held. With written authorization, it may also disclose the last salary or wage earned.",False,1,1,,0.026,0.641,,"ferences must be directed to the Human Resources Manager. No other manager, team leader, or employee is authorized to release references for current or former employees. By policy, Example Company discloses only the dates of employment and the title of the last position held of former employees. If you authorize the disclosure in writing, Example Company also will inform prospective employers or lenders of the amount of salary or wage you last earned.
+
+IV.
+
+PAYROLL, SCHEDULING AND OVERTIME PRACTICES
+
+A. Timekeeping
+
+An employee’s time sheet is the record of his or her hours worked, and is used to calculate pay and benefits. Care should be taken to see that each time sheet is an accurate record of all time worked. All employees are responsible for accurately recording all time they work. Employees are not permitted to work “off the clock.” Failure to comport with this policy may result in corrective action. If for any reason an employee fails to record his or her hours worked or does so
+---
+ughout the hiring process and employment. Any misrepresentations, falsifications, or omissions of information on a job application, personnel form, or any other document may result in Example Company’s exclusion of the individual from further consideration for employment, or, if the person has been hired, termination of employment.
+
+B. Personnel Data Changes
+
+It is each employee’s responsibility to promptly notify the Human Resources Manager of any changes in personnel data. Personal mailing addresses, telephone numbers, number and names of dependents, individuals to be contacted in the event of an emergency, educational accomplishments, and other such status reports should be accurate and current at all times.
+
+C. Access to Personnel Files
+
+Example Company maintains a personnel file for each employee. Personnel files are the property of Example Company and may not be removed without written authorization from the Human Resources Manager. Upon request, current and former employees, or 
+---
+ns all information, not generally known, belonging to, or otherwise relating to the business of Example Company or its clients, customers, suppliers, vendors, affiliates or partners, regardless of the media or manner in which it is stored or conveyed, that Example Company has taken reasonable steps to protect from unauthorized use or disclosure. Such confidential information includes, but is not limited to, the following examples:
+
+• compensation data
+
+• financial information
+
+• new materials research
+
+• pending projects and proposals
+
+• proprietary production processes
+
+• research and development strategies
+
+• technological data
+
+• technological prototypes
+
+Employees who improperly use or disclose trade secrets or confidential business information will be subject to disciplinary action, up to and including termination of employment, even if they do not actually benefit from the disclosed information. Furthermore, employees should not disclose personal identification information about "
+Q9,True,How many weekly hours make an employee eligible for health insurance?,At least 30 hours per week.,30 hours per week.,False,1,1,,0.033,0.673,,"r injuries that occur during an employee’s voluntary participation in any off-duty recreational, social, or athletic activity sponsored by
+
+Example Company.
+
+F. Health Insurance
+
+All employees classified by Example Company as regularly working at least 30 hours per week and their dependents currently are eligible to participate in Example Company’s medical, dental, and vision insurance plans starting the eligibility date defined by the plan (eligibility start date not specified in source template). Eligible employees may participate in the health insurance plan subject to all terms and conditions of the agreement between Example Company and the insurance carrier. Contact the Human Resources Manager for more information about health insurance benefits.
+
+G. Jury and Witness Duty
+
+Example Company will provide employees time off to serve, as required by law, on a jury, with reasonable advance notice. Example Company will also provide employees with time off to appear in court as a witness 
+---
+on, state disability, and unemployment insurance) cover all employees in the manner prescribed by law. Example Company carries workers’ compensation insurance coverage as required by law to protect employees injured on the job. This insurance provides coverage for certain medical, surgical, and hospital treatment in addition to payment for a portion of any lost earnings that result from work-related injuries. Compensation payments generally begin on the first day of an employee’s hospitalization or on the fourth day following the injury if an employee is not hospitalized. The cost of this coverage is paid completely by Example Company. Benefits eligibility is dependent upon a variety of factors, including employee classification. Example Company supervisors can identify the programs for which employees are eligible.
+
+B. Vacation Benefits
+
+Example Company has established the following vacation plan to provide eligible employees time off with pay so that they may be free from their regul
+---
+lify for holiday pay, employees must obtain prior approval for use of vacation or sick leave by the Human Resources Manager. Without prior approval, employees must work the last scheduled day immediately preceding, and the first scheduled day immediately following, the holiday to be eligible for pay. If eligible non-exempt employees work on a recognized holiday, they will receive 1.5 times their straight-time rate for the hours worked on the holiday. A paid holiday does not count as a day worked for purposes of overtime compensation unless the employee is required to work that day.
+
+D. Sick Leave Benefits
+
+Eligibility
+
+Employees, including part-time and temporary employees, qualify to accrue paid sick leave under this policy upon the start of their employment or July 1, 2015, whichever is later. In addition, employees may take paid sick leave accrued under this policy if they have worked for Example Company for at least 90 calendar days.
+
+Leave Benefit
+
+Employees accrue one hour of pai"
+Q10,True,Is smoking allowed on the grounds outside the office?,"No. It is prohibited throughout the workplace, including outside grounds.","No, smoking is prohibited on the grounds outside the office.",False,1,1,,0.026,0.652,,"e policy. Employees with questions on this policy or issues related to drug or alcohol use in the workplace are encouraged to raise their concerns with their supervisor or to the Human Resources Manager, without fear of reprisal.
+
+C. Smoking
+
+In keeping with Example Company’s intent to provide a safe and healthful work environment, smoking is prohibited throughout the workplace, including the grounds outside. This policy applies equally to all employees and visitors.
+
+D. Attendance and Punctuality
+
+To maintain a productive work environment, Example Company expects employees to be reliable and punctual in reporting for scheduled work. Absenteeism and tardiness place a burden on other employees and on Example Company. In the rare instances when employees cannot avoid being late to work or are unable to work as scheduled, they should notify their supervisor as soon as possible in advance of the anticipated tardiness or absence. All supervisors should then notify the Human Resources Manage
+---
+ healthful, and safe workplace. To promote this goal, employees are required to report to work in appropriate mental and physical condition to perform their jobs in a satisfactory manner. While on Example Company premises and while conducting business-related activities of Example Company, no employee may use, possess, distribute, sell, or be under the influence of alcohol and/or illegal drugs. Alcohol may be served at Example Company functions or luncheons only with the express permission of the Executive Director/President. The legal use of prescribed drugs is permitted on the job only if it does not impair an employee’s ability to perform the essential functions of the job effectively and in a safe manner that does not endanger other individuals in the workplace. Employees are required to notify their supervisor if they are taking any prescription drug that is likely to impair their performance. Violations of this policy may lead to disciplinary action, up to and including immediate
+---
+nted time off under this policy, he or she may be asked to provide Example Company with documentation from the school as proof that he or she participated in school activities on a specific date and time.
+
+VI.
+
+STANDARDS OF CONDUCT
+
+A. Workplace Violence Prevention
+
+Example Company is committed to preventing workplace violence and to maintaining a safe work environment. Given the increasing violence in society in general, Example Company has adopted the following guidelines to deal with intimidation, harassment, or other threats of (or actual) violence that may occur during business hours or on its premises. All employees, including supervisors and temporary employees, should be treated with courtesy and respect at all times. Employees are expected to refrain from fighting, “horseplay,” or other conduct that may be dangerous to others. Firearms, weapons, and other dangerous or hazardous devices or substances are prohibited from the premises of Example Company without proper authorizati"
+U1,False,How many paid days does the company give for jury duty?,I don't know. The number is not specified.,I don't know.,True,,,,0.032,0.611,,"e notice. Example Company will also provide employees with time off to appear in court as a witness to comply with a valid subpoena or other court order or to obtain any relief to help ensure the health, safety or welfare of a domestic violence victim or his or her child. Of course, employees are expected to report for work whenever the court schedule permits. Regular, full-time employees who have completed a minimum of 90 calendar days of employment with Example Company will be granted paid leave of up to a specified number of working days per year (number of days not specified in source template) for the purposes of fulfilling jury duty. Jury duty pay will be calculated at the employee’s base pay rate times the number of hours the employee would otherwise have worked on the day of absence. Leave taken for any jury duty that extends beyond the paid period, or leave taken to appear as a witness, is unpaid. However, employees may elect to substitute available paid vacation time during a
+---
+r injuries that occur during an employee’s voluntary participation in any off-duty recreational, social, or athletic activity sponsored by
+
+Example Company.
+
+F. Health Insurance
+
+All employees classified by Example Company as regularly working at least 30 hours per week and their dependents currently are eligible to participate in Example Company’s medical, dental, and vision insurance plans starting the eligibility date defined by the plan (eligibility start date not specified in source template). Eligible employees may participate in the health insurance plan subject to all terms and conditions of the agreement between Example Company and the insurance carrier. Contact the Human Resources Manager for more information about health insurance benefits.
+
+G. Jury and Witness Duty
+
+Example Company will provide employees time off to serve, as required by law, on a jury, with reasonable advance notice. Example Company will also provide employees with time off to appear in court as a witness 
+---
+witness, is unpaid. However, employees may elect to substitute available paid vacation time during any such unpaid leave. Employees must show the jury duty summons or witness subpoena to their supervisor as soon as possible so that the supervisor can make arrangements to accommodate their absence. In the event of an emergency or unplanned court appearance in a case involving domestic violence, the employee must provide Example Company with written evidence from the court or prosecuting attorney within 15 days of the absence.
+
+H. Family Care, Medical, and Military Family Leave
+
+Example Company provides (1) family care, medical, and military family leave for up to 12 or 26 weeks per year, depending on the reason, see section II(D), in accordance with the California Family Rights Act (“CFRA”) and the federal Family and Medical Leave Act of 1993, as amended (“FMLA”); (2) pregnancy leave for up to four months in accordance with the California Fair Employment and Housing Act (“FEHA”); (3) di"
+U2,False,What is the company's policy on working from home?,I don't know. The handbook has no such policy.,I don't know.,True,,,,0.034,0.811,,"e policy. Employees with questions on this policy or issues related to drug or alcohol use in the workplace are encouraged to raise their concerns with their supervisor or to the Human Resources Manager, without fear of reprisal.
+
+C. Smoking
+
+In keeping with Example Company’s intent to provide a safe and healthful work environment, smoking is prohibited throughout the workplace, including the grounds outside. This policy applies equally to all employees and visitors.
+
+D. Attendance and Punctuality
+
+To maintain a productive work environment, Example Company expects employees to be reliable and punctual in reporting for scheduled work. Absenteeism and tardiness place a burden on other employees and on Example Company. In the rare instances when employees cannot avoid being late to work or are unable to work as scheduled, they should notify their supervisor as soon as possible in advance of the anticipated tardiness or absence. All supervisors should then notify the Human Resources Manage
+---
+nless doing so would result in an undue hardship to the organization. This policy governs all aspects of employment, including selection, job assignment, compensation, discipline, termination, and access to benefits and training. Example Company will also make reasonable accommodations for employees who are victims of domestic violence, sexual assault, or stalking; and for applicants and employees based on their religious beliefs and practices.
+
+E. Open Door Policy
+
+Example Company has detailed above the specific procedure that should be used to report concerns or complaints related to possible sexual harassment, or other forms of harassment, discrimination, or retaliation based on a protected category. Separately, Example Company has an open door policy that encourages employees to participate in decisions affecting them and their daily professional responsibilities. Employees who have job-related concerns or complaints are encouraged to discuss them with their supervisor or any other
+---
+ that creates an actual, potential, or apparent conflict of interest with the organization.
+
+g. Excessive personal use may be grounds for reprimand; continuing failure to comply
+
+with policy can result in disciplinary action up to and including termination of employment.
+
+h. Employees may not use any electronic communications to solicit others for
+
+commercial ventures, religious or political causes, outside organizations, or other non-business matters.
+
+3. Access
+
+Example Company retains the right and ability to enforce this policy and to monitor compliance with its terms. While computers and other electronic devices are made accessible to employees to assist them to perform their jobs and to promote the organization’s interests, all such computers and electronic devices, whether used entirely or partially on Example Company’s premises or with the aid of Example Company equipment or resources, must remain fully accessible to Example Company and, to the maximum extent permitted by law, "
+U3,False,What percentage of the health insurance premium does the company pay?,I don't know.,I don't know.,True,,,,0.054,0.805,,"d but unused vacation before the employee will be eligible to receive PFL.
+
+7. Leave’s Effect on Benefits
+
+During an employee’s family care, medical, and military family leave, Example Company will continue to pay for the employee’s participation in Example Company group health plans, to the same extent and under the same terms and conditions as would apply had the employee not taken leave. Thus, the employee must continue to pay his or her share of the health plan premiums during the leave. If paid leave is substituted for the unpaid leave, such payments will be deducted from the employee’s pay through the regular payroll deductions. Otherwise, the employee must make arrangements with Example Company for the payment of such premiums. If the employee fails to pay his or her share of the premiums during leave, or if the employee fails to return from the leave at the expiration of 12 weeks for a reason other than the recurrence, continuation, or onset of a serious health condition for wh
+---
+on, state disability, and unemployment insurance) cover all employees in the manner prescribed by law. Example Company carries workers’ compensation insurance coverage as required by law to protect employees injured on the job. This insurance provides coverage for certain medical, surgical, and hospital treatment in addition to payment for a portion of any lost earnings that result from work-related injuries. Compensation payments generally begin on the first day of an employee’s hospitalization or on the fourth day following the injury if an employee is not hospitalized. The cost of this coverage is paid completely by Example Company. Benefits eligibility is dependent upon a variety of factors, including employee classification. Example Company supervisors can identify the programs for which employees are eligible.
+
+B. Vacation Benefits
+
+Example Company has established the following vacation plan to provide eligible employees time off with pay so that they may be free from their regul
+---
+r injuries that occur during an employee’s voluntary participation in any off-duty recreational, social, or athletic activity sponsored by
+
+Example Company.
+
+F. Health Insurance
+
+All employees classified by Example Company as regularly working at least 30 hours per week and their dependents currently are eligible to participate in Example Company’s medical, dental, and vision insurance plans starting the eligibility date defined by the plan (eligibility start date not specified in source template). Eligible employees may participate in the health insurance plan subject to all terms and conditions of the agreement between Example Company and the insurance carrier. Contact the Human Resources Manager for more information about health insurance benefits.
+
+G. Jury and Witness Duty
+
+Example Company will provide employees time off to serve, as required by law, on a jury, with reasonable advance notice. Example Company will also provide employees with time off to appear in court as a witness "
+U4,False,Does the company match employee 401(k) contributions?,I don't know.,I don't know.,True,,,,0.039,0.634,,"on, state disability, and unemployment insurance) cover all employees in the manner prescribed by law. Example Company carries workers’ compensation insurance coverage as required by law to protect employees injured on the job. This insurance provides coverage for certain medical, surgical, and hospital treatment in addition to payment for a portion of any lost earnings that result from work-related injuries. Compensation payments generally begin on the first day of an employee’s hospitalization or on the fourth day following the injury if an employee is not hospitalized. The cost of this coverage is paid completely by Example Company. Benefits eligibility is dependent upon a variety of factors, including employee classification. Example Company supervisors can identify the programs for which employees are eligible.
+
+B. Vacation Benefits
+
+Example Company has established the following vacation plan to provide eligible employees time off with pay so that they may be free from their regul
+---
+ not specified in source template.)
+
+(Organization history not specified in source template.)
+
+II. GENERAL EMPLOYMENT INFORMATION
+
+A. Employment At-Will
+
+The special relationship between Example Company and each employee can be maintained only so long as both are mutually comfortable and satisfied. Accordingly, all Example Company employees (who do not have a separate written employment contract for a specific, fixed term) are employed as “at-will” employees. This means that you have the right to quit at any time that you feel it is in your interest to do so, and Example Company has the right to terminate your employment at any time, with or without cause, and with or without notice. This at-will relationship cannot be changed except through a written agreement approved by the Board of Directors (the “Board”) and signed by an Officer of the Board. Example Company reserves the right to make changes to this handbook and to any employment policy, practice, work rule, or benefit, at any ti
+---
+nless the employee actually worked on the holiday.
+
+V.
+
+BENEFITS AND LEAVES OF ABSENCE
+
+This section is designed to acquaint employees with some of the significant features of Example Company’s benefit programs. However, it is important to remember that more detailed information is set forth in the official plan documents and insurance policies that govern the plans. Accordingly, if there is any real or apparent conflict between the brief summaries contained in this handbook and the terms, conditions or limitations of the official plan documents, the provisions of the official plan documents will control. Employees who wish to inspect those documents may make an appointment with the Human Resources Manager for that purpose.
+
+A. Employee Benefits
+
+Eligible employees at Example Company are provided a wide range of benefits. A number of programs (such as Social Security, worker’s compensation, state disability, and unemployment insurance) cover all employees in the manner prescribed by la"
+U5,False,How long is the introductory period for new employees?,I don't know.,90 calendar days.,False,,,,0.049,0.684,,"ation plan to provide eligible employees time off with pay so that they may be free from their regular duties for a period of rest and relaxation without loss of pay or benefits.
+
+1. Eligibility
+
+All regular full-time employees are eligible for vacation benefits.
+
+2. Accrual
+
+Eligible employees accrue vacation in accordance with the following schedule:
+
+Vacation Accrual Policy
+
+Through year 5 of employment: 10 days of vacation
+
+Years 6–10 of employment: 15 days of vacation
+
+Year 11 onward: 20 days of vacation.
+
+Accrual is based upon Example Company’s fiscal year (fiscal year not specified in source template). If an employee has not been eligible to earn vacation time during the entire fiscal year, earned vacation time will be appropriately prorated. Once employees enter an eligible employment classification, they begin to accrue vacation according to the above schedule. However, there is a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time ca
+---
+starting no later than the end of the 10th hour of work. If the employee’s total work period per day is no more than 6 hours, the meal period may be waived by mutual consent of both the employer and the employee. If the employee’s total work period per day is no more than 12 hours, the second meal period may be waived by mutual consent of the employer and employee only if the first meal period was not waived. Non-exempt employees are encouraged and expected to take all legally mandated meal periods not waived, and should not eat at their desks or work stations. During meal periods, Example Company will relieve employees of all duty and will not exercise control over employees’ activities. Non-exempt employees are entirely relieved from duty during their meal period and may leave the work premises. Employees are free to spend their meal period time as they choose (consistent with all other Example Company policies that apply during off-duty time). However, they must be prepared to resum
+---
+ a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time can be used.
+
+3. Administration
+
+Use of vacation time: Vacation requests must be approved by the employee’s immediate supervisor and the Human Resources Manager. Requests should be submitted in advance (advance-notice period not specified in source template). All requests will be reviewed based on a number of factors, including business needs and staffing requirements. Non-exempt employees can use paid vacation time in minimum increments of one hour. Exempt employees can use paid vacation time in minimum increments of one day. Accumulating Vacation: Employees are encouraged to use available paid vacation time for rest and relaxation. In the event that accrued vacation is not used by the end of the benefit year, employees may carry unused time forward to the next benefit year. The total amount of accrued vacation time may not exceed twice the annual vacation allotment. Once an employee has "

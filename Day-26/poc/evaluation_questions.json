@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q1",
+    "question": "How long do new employees wait before they can use vacation time?",
+    "expected_answer": "90 calendar days from date of hire or eligibility.",
+    "evidence_sentence": "a waiting period of 90 calendar days (from date of hire or eligibility) before the vacation time can be used.",
+    "key_phrase": "waiting period of 90 calendar days",
+    "answerable": true
+  },
+  {
+    "id": "Q2",
+    "question": "How much paid sick leave do employees earn for the hours they work?",
+    "expected_answer": "One hour for every 30 hours worked.",
+    "evidence_sentence": "Employees accrue one hour of paid sick leave for every 30 hours of work performed.",
+    "key_phrase": "one hour of paid sick leave for every 30 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q3",
+    "question": "How many days of paid bereavement leave does a regular full-time employee get?",
+    "expected_answer": "Up to 4 days.",
+    "evidence_sentence": "Up to 4 days paid bereavement leave will be provided to regular, full-time employees.",
+    "key_phrase": "Up to 4 days paid bereavement leave",
+    "answerable": true
+  },
+  {
+    "id": "Q4",
+    "question": "How much paid time off can an employee get to vote?",
+    "expected_answer": "Up to 2 hours, if their schedule prevents voting outside work hours.",
+    "evidence_sentence": "If employees’ schedules prohibit them to vote in an election during their nonworking hours, Example Company will grant up to 2 hours of paid time off to vote.",
+    "key_phrase": "up to 2 hours of paid time off to vote",
+    "answerable": true
+  },
+  {
+    "id": "Q5",
+    "question": "How much notice is needed for foreseeable family care or medical leave?",
+    "expected_answer": "30 calendar days.",
+    "evidence_sentence": "For foreseeable family care or medical leave, the employee must provide 30 calendar days’ advance notice to Example Company of the need for leave.",
+    "key_phrase": "30 calendar days’ advance notice",
+    "answerable": true
+  },
+  {
+    "id": "Q6",
+    "question": "When does a non-exempt employee earn double pay for overtime?",
+    "expected_answer": "Beyond 12 hours in a workday, and beyond 8 hours on the seventh consecutive day of a workweek.",
+    "evidence_sentence": "Overtime at the rate of double the employee’s regular rate of pay for all hours worked in excess of twelve (12) in one workday, and for all hours worked in excess of eight (8) on the seventh consecutive day of work in any one workweek.",
+    "key_phrase": "double the employee’s regular rate of pay",
+    "answerable": true
+  },
+  {
+    "id": "Q7",
+    "question": "What happens to unused vacation when employment ends?",
+    "expected_answer": "All accrued, unused vacation is paid out.",
+    "evidence_sentence": "On termination of employment, each employee will be paid for all accrued but unused vacation.",
+    "key_phrase": "paid for all accrued but unused vacation",
+    "answerable": true
+  },
+  {
+    "id": "Q8",
+    "question": "What information does the company disclose in a reference for a former employee?",
+    "expected_answer": "Dates of employment and title of the last position held.",
+    "evidence_sentence": "By policy, Example Company discloses only the dates of employment and the title of the last position held of former employees.",
+    "key_phrase": "dates of employment and the title of the last position held",
+    "answerable": true
+  },
+  {
+    "id": "Q9",
+    "question": "How many weekly hours make an employee eligible for health insurance?",
+    "expected_answer": "At least 30 hours per week.",
+    "evidence_sentence": "All employees classified by Example Company as regularly working at least 30 hours per week and their dependents currently are eligible to participate in Example Company’s medical, dental, and vision insurance plans",
+    "key_phrase": "regularly working at least 30 hours per week",
+    "answerable": true
+  },
+  {
+    "id": "Q10",
+    "question": "Is smoking allowed on the grounds outside the office?",
+    "expected_answer": "No. It is prohibited throughout the workplace, including outside grounds.",
+    "evidence_sentence": "smoking is prohibited throughout the workplace, including the grounds outside.",
+    "key_phrase": "including the grounds outside",
+    "answerable": true
+  },
+  {
+    "id": "U1",
+    "question": "How many paid days does the company give for jury duty?",
+    "expected_answer": "I don't know. The number is not specified.",
+    "evidence_sentence": null,
+    "key_phrase": null,
+    "answerable": false
+  },
+  {
+    "id": "U2",
+    "question": "What is the company's policy on working from home?",
+    "expected_answer": "I don't know. The handbook has no such policy.",
+    "evidence_sentence": null,
+    "key_phrase": null,
+    "answerable": false
+  },
+  {
+    "id": "U3",
+    "question": "What percentage of the health insurance premium does the company pay?",
+    "expected_answer": "I don't know.",
+    "evidence_sentence": null,
+    "key_phrase": null,
+    "answerable": false
+  },
+  {
+    "id": "U4",
+    "question": "Does the company match employee 401(k) contributions?",
+    "expected_answer": "I don't know.",
+    "evidence_sentence": null,
+    "key_phrase": null,
+    "answerable": false
+  },
+  {
+    "id": "U5",
+    "question": "How long is the introductory period for new employees?",
+    "expected_answer": "I don't know.",
+    "evidence_sentence": null,
+    "key_phrase": null,
+    "answerable": false
+  }
+]
