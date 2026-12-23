@@ -3,7 +3,9 @@
 **Author:** Vaishali J  
 **Date:** 23 December 2026  
 **Review type:** Self-review  
-**Baseline:** tag `day28-baseline`
+**Baseline:** tag `day28-baseline` (commit `ee00625`)  
+**Branch:** `day28/code-quality-improvements`  
+**Pull Request:** [LINK](https://github.com/vaishalijeyaraj/AI-ML-Internship/pull/1)
 
 ## 1. Introduction
 
@@ -32,16 +34,43 @@ This report reviews one feature built earlier in the internship, records its wea
 
 ## 5. Improvements Made
 
-_To be completed after the changes._
+| ID | Improvement | Commit |
+|---|---|---|
+| F1 | `group_sum` still returns at most 20 groups, and now reports `total_groups` and `truncated`. The tool description tells the model to mention it | `42fff61` |
+| F2 | Sums and group totals are rounded to 10 decimal places | `42fff61` |
+| F3 | Reading, column matching, describing, grouping and calculating are separate functions | `42fff61` |
+| F4 | Docstrings added | `42fff61` |
+| F5 | Clearer names, such as `numbered_rows` and `missing_counts` | `42fff61` |
+| F6 | Assertion-based tests added | `42fff61` |
+| R1 | Found in self-review of the PR: catching every `ValueError` could show raw Python messages. Added `AnalyzerError` for expected errors and a generic message for unexpected ones, with a test | `c8476a8` |
 
 ## 6. Testing and Validation
 
-Baseline outputs are saved in `Day-28/Evidence/`. Results after the changes: _to be completed._
+| Check | Before | After |
+|---|---|---|
+| Groups returned from 25 | 20, no warning | 20, with `total_groups` and `truncated` |
+| Sum of 0.1 and 0.2 | `0.30000000000000004` | `0.3` |
+| Data analyzer test | Printed results only | All assertion checks passed |
+| Agent safety checks | Completed | Completed |
+
+A live run after commit `42fff61` selected `group_sum` and returned the correct totals. It was not repeated after `c8476a8`. Evidence is in `Day-28/Evidence/`.
+
+**Limitations observed**
+
+- The model added a `$` sign, although the data names no currency.
+- The model did not mention the one skipped row.
+- When `truncated` is true, mentioning it depends on the model following the instruction. This was not tested live.
+- Weather and web search tests were not run, as their code was not changed.
 
 ## 7. Git Commit Details
 
-_To be completed._
+| Commit | Message |
+|---|---|
+| `f6cb238` | docs(day28): record initial code review and baseline results |
+| `42fff61` | refactor(day20): improve data analyzer and fix silent group truncation |
+| `ad8c25f` | test(day28): add after-change evidence |
+| `c8476a8` | fix(day20): hide unexpected error messages after self-review |
 
 ## 8. Conclusion
 
-_To be completed._
+The Data Analyzer now reports when results are cut short, shows cleaner totals, is split into documented functions and has tests that can fail. The self-review found one further weakness, which was fixed before merging. This exercise was done by one person, so it practised the pull request workflow but not review by a teammate.
