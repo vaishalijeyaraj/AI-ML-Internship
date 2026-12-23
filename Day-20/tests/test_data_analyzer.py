@@ -1,4 +1,6 @@
 """Checks the Data Analyzer. Run from Day-20: python -m tests.test_data_analyzer"""
+from unittest.mock import patch
+
 from tools.data_analyzer import data_analyzer
 from tools.file_reader import DATA_FOLDER
 
@@ -52,7 +54,15 @@ def check_fixes():
         decimals_file.unlink(missing_ok=True)
 
 
+def check_unexpected_error_is_hidden():
+    failure = ValueError("internal detail")
+    with patch("tools.data_analyzer._read_csv", side_effect=failure):
+        reply = data_analyzer("sales.csv", "describe")
+    assert reply == {"ok": False, "error": "Could not analyse the file"}
+
+
 check_sample_file()
 check_errors()
+check_unexpected_error_is_hidden()
 check_fixes()
 print("All data analyzer checks passed")

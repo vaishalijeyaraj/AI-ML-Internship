@@ -9,17 +9,21 @@ MAX_GROUPS = 20  # keeps the reply sent to the model small
 NOISE_DECIMALS = 10  # turns 0.30000000000000004 into 0.3
 
 
+class AnalyzerError(Exception):
+    """An expected problem, with a message that is safe to show the user."""
+
+
 def _error(message):
     return {"ok": False, "error": message}
 
 
 def _read_csv(file_name):
-    """Return (columns, rows). Raise ValueError with a message for the user."""
+    """Return (columns, rows). Raise AnalyzerError if that is not possible."""
     path = (DATA_FOLDER / str(file_name)).resolve()
     if not path.is_relative_to(DATA_FOLDER) or path.suffix.lower() != ".csv":
-        raise ValueError("Only CSV files in the data folder are allowed")
+        raise AnalyzerError("Only CSV files in the data folder are allowed")
     if not path.is_file():
-        raise ValueError("File not found")
+        raise AnalyzerError("File not found")
     try:
         with open(path, newline="", encoding="utf-8-sig") as file:
             header = file.readline()
@@ -30,9 +34,9 @@ def _read_csv(file_name):
             columns = reader.fieldnames or []
             rows = list(reader)
     except (OSError, UnicodeDecodeError, csv.Error) as error:
-        raise ValueError("Could not read the CSV file") from error
+        raise AnalyzerError("Could not read the CSV file") from error
     if not rows:
-        raise ValueError("The file has no data rows")
+        raise AnalyzerError("The file has no data rows")
     return columns, rows
 
 
@@ -46,11 +50,11 @@ def _to_number(text):
 
 
 def _find_column(columns, requested, argument_name):
-    """Match a column name ignoring case. Raise ValueError if there is none."""
+    """Match a column name ignoring case. Raise AnalyzerError if there is none."""
     by_lowercase_name = {name.lower(): name for name in columns}
     match = by_lowercase_name.get(str(requested).lower())
     if match is None:
-        raise ValueError(f"{argument_name} is missing or wrong. Available: {columns}")
+        raise AnalyzerError(f"{argument_name} is missing or wrong. Available: {columns}")
     return match
 
 
@@ -105,8 +109,10 @@ def data_analyzer(file_name, operation, column=None, group_by=None):
         group_column = None
         if operation == "group_sum":
             group_column = _find_column(columns, group_by, "'group_by'")
-    except ValueError as error:
+    except AnalyzerError as error:
         return _error(str(error))
+    except ValueError:  # unexpected, so do not expose Python's own message
+        return _error("Could not analyse the file")
 
     parsed_rows = [(row, _to_number(row[number_column])) for row in rows]
     numbered_rows = [(row, number) for row, number in parsed_rows if number is not None]
