@@ -1,0 +1,20 @@
+Unknown tool: {'ok': False, 'error': 'Unknown tool'}
+Bad JSON: {'ok': False, 'error': 'Arguments are not valid JSON'}
+Missing argument: {'ok': False, 'error': "Missing: ['expression'], unexpected: []"}
+
+Five-call limit
+  [tool] calculator {'expression': '1+1'} -> ok
+  [tool] calculator {'expression': '2+1'} -> ok
+  [tool] calculator {'expression': '3+1'} -> ok
+  [tool] calculator {'expression': '4+1'} -> ok
+  [tool] calculator {'expression': '5+1'} -> ok
+I reached the five tool call limit, so the task may be incomplete. Last successful result: {"ok": true, "result": 6}
+
+Repeated failed call
+  [tool] calculator {'expression': '1/0'} -> error: Cannot divide by zero
+  [tool] calculator {'expression': '1/0'} -> error: This exact call already failed
+  [tool] calculator {'expression': '1/0'} -> error: This exact call already failed
+  [tool] calculator {'expression': '1/0'} -> error: This exact call already failed
+  [tool] calculator {'expression': '1/0'} -> error: This exact call already failed
+
+All agent checks finished
