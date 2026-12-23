@@ -1,0 +1,4 @@
+1. Groups in file: 25, groups returned: 20
+   Keys in reply: ['ok', 'result', 'rows_used', 'rows_skipped']
+2. Sum of 0.1 and 0.2: 0.30000000000000004
+3. Null character in name: {'ok': False, 'error': 'File not found'}

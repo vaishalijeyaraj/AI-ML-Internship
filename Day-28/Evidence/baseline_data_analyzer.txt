@@ -1,0 +1,6 @@
+{'ok': True, 'result': {'rows': 6, 'columns': ['month', 'product', 'revenue'], 'missing': {'month': 0, 'product': 0, 'revenue': 1}}}
+{'ok': True, 'result': 250000.0, 'rows_used': 5, 'rows_skipped': 1}
+{'ok': True, 'result': 50000.0, 'rows_used': 5, 'rows_skipped': 1}
+{'ok': True, 'result': {'Laptop': 215000.0, 'Mouse': 20000.0, 'Keyboard': 15000.0}, 'rows_used': 5, 'rows_skipped': 1}
+{'ok': False, 'error': "'column' (the number column) is missing or wrong. Available: ['month', 'product', 'revenue']"}
+{'ok': False, 'error': 'File not found'}
