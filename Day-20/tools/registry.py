@@ -98,7 +98,8 @@ TOOLS = {
                     "Use it instead of file_reader for totals, averages, "
                     "minimum, maximum or comparing groups. "
                     "Use describe first if you do not know the column names. "
-                    "If it returns an error, report it; do not work out the numbers yourself."
+                    "If it returns an error, report it; do not work out the numbers yourself. "
+                    "If truncated is true, say that only the top groups are shown."
                 ),
                 "parameters": {
                     "type": "object",
