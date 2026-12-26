@@ -1,0 +1,7 @@
+-r ../Day-23/requirements.txt
+fastapi
+uvicorn
+
+requests
+
+python-multipart

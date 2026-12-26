@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Assistant</title>
+<style>
+:root{--navy:#172033;--blue:#2157d5;--ink:#1c2536;--mute:#5d687b;--line:#d5dbe6;--bg:#eef1f6}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font:15px/1.55 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+h1{font-size:19px;margin:0}header p{margin:0;opacity:.75;font-size:13px}
+main{max-width:1060px;margin:auto;padding:24px;display:grid;grid-template-columns:270px 1fr;gap:24px}
+#library{grid-column:1/-1}
+#ask{grid-column:1/-1}.muted{color:var(--mute);font-size:13px;margin:6px 0}
+.doc{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}.doc strong{display:block}.doc small{color:var(--mute)}.delete{padding:5px 10px;background:#fff;color:#a12620;border:1px solid #d9aaa6;font-size:13px}
+textarea{width:100%;min-height:80px;padding:12px;font:inherit;border:1px solid var(--line);border-radius:8px}
+button,.file{background:var(--blue);color:#fff;border:0;border-radius:6px;padding:9px 18px;font:inherit;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}.plain,.file{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px}
+h2{font-size:17px;margin:0 0 10px}ol{list-style:none;margin:0;padding:0}
+#agents li{padding:10px 12px;border-left:3px solid var(--line);background:#fff;margin-bottom:6px}
+#agents small{display:block;color:var(--mute)}#agents li.running{border-color:var(--blue);background:#e5edff}
+#agents li.done{border-color:#178a4c}#agents li.failed{border-color:#b42318}
+section.panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;min-width:0;overflow-wrap:anywhere}
+.badge{padding:3px 12px;border-radius:20px;font-weight:600}.approved{background:#d9f2e3;color:#0d6b39}
+.needs_manual_review,.insufficient_evidence{background:#ffe8c7;color:#8a4b00}
+.error{background:#fde8e6;color:#97180d;padding:10px 12px;border-radius:6px}
+#report h3{font-size:16px;margin:20px 0 6px}#report h4{font-size:15px;margin:14px 0 4px}
+details{border-top:1px solid var(--line);padding:8px 0}blockquote{margin:6px 0;color:var(--mute);white-space:pre-wrap}
+:focus-visible{outline:3px solid #8aa9ff}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:14px}}
+</style>
+</head>
+<body>
+<header><div><h1>Research Assistant</h1><p>Five-agent research workflow</p></div><span id="health">Checking service</span></header>
+<main>
+<section class="panel" id="library">
+  <div class="row" style="justify-content:space-between"><h2>Knowledge documents</h2><button class="plain" id="refreshDocs" type="button">Refresh</button></div>
+  <p class="muted">Upload PDF or TXT files. The Coordinator decides whether a question needs these documents, the web, or both.</p>
+  <div class="row">
+    <label class="file">Choose document<input id="uploadFile" type="file" accept=".pdf,.txt,application/pdf,text/plain" hidden></label>
+    <button id="uploadBtn" type="button" disabled>Upload and index</button>
+  </div>
+  <p id="uploadNote" class="muted" role="status">PDF or TXT · up to 10 MB</p>
+  <p id="uploadError" class="error" role="alert" hidden></p>
+  <div id="documents"><p class="muted">Loading indexed documents…</p></div>
+</section>
+<div id="ask">
+  <h2><label for="q">What would you like to research?</label></h2>
+  <textarea id="q" maxlength="1000" placeholder="How does our vacation policy compare with US private industry?"></textarea>
+  <div class="row"><button id="go">Start research</button><label class="file">Open saved result<input id="file" type="file" accept=".json" hidden></label><span id="note" role="status"></span></div>
+  <p id="error" class="error" role="alert" hidden></p>
+</div>
+<aside><h2>Research activity</h2><ol id="agents"></ol></aside>
+<section class="panel">
+  <div class="row" style="justify-content:space-between"><h2>Research report</h2><span id="status"></span></div>
+  <p id="saved" hidden></p>
+  <div id="report">Your report will appear here. A run can take several minutes.</div>
+  <div id="sources"></div>
+  <div class="row" id="downloads" hidden><button class="plain" id="md">Download report</button><button class="plain" id="json">Download full result</button></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const AGENTS=[["planner","Coordinator","Plans the research"],["research","Research agent","Searches documents and web"],["analyzer","Analyzer agent","Writes claims from evidence"],["critic","Critic agent","Checks claims against evidence"],["writer","Writer agent","Prepares the report"]];
+const LABEL={approved:"Approved by automated checks",needs_manual_review:"Needs manual review",insufficient_evidence:"Insufficient evidence"};
+let current=null,timer=null;
+let documentsBusy=false;
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+async function loadDocuments(){
+  if(documentsBusy)return;documentsBusy=true;
+  try{
+    const data=await api("/documents");
+    const host=$("documents");host.replaceChildren();
+    if(!data.documents?.length){host.append(el("p","No documents indexed yet. Upload a PDF or TXT file to get started.","muted"));return}
+    for(const doc of data.documents){
+      const row=el("div","","doc"),info=el("div"),name=el("strong",doc.filename),meta=el("small",`${doc.file_type.toUpperCase()} · ${doc.chunks} chunks`),del=el("button","Remove","delete");
+      del.type="button";del.onclick=async()=>{
+        if(!confirm(`Remove ${doc.filename} from the knowledge base?`))return;
+        del.disabled=true;
+        try{await api("/documents/"+encodeURIComponent(doc.doc_id),{method:"DELETE"});$("uploadNote").textContent=`Removed ${doc.filename}.`;await loadDocuments()}
+        catch(error){$("uploadError").textContent=error.message;$("uploadError").hidden=false;del.disabled=false}
+      };
+      info.append(name,meta);row.append(info,del);host.append(row);
+    }
+  }catch(error){$("documents").textContent="Could not load documents. Check that the Day-17 RAG API is running.";$("uploadError").textContent=error.message;$("uploadError").hidden=false}
+  finally{documentsBusy=false}
+}
+function showAgents(events){
+  $("agents").replaceChildren(...AGENTS.map(([key,name,job])=>{
+    const mine=events.filter(e=>e.agent===key),last=mine.at(-1),runs=mine.filter(e=>e.state==="running").length;
+    const li=el("li","",last?last.state:"");
+    li.append(el("strong",name),el("small",job),el("small",last?({running:"Working now",done:"Finished",failed:"Failed"})[last.state]+(runs>1?`, run ${runs} times`:""):"Not started"));
+    return li}))
+}
+function fail(msg){$("error").textContent=msg;$("error").hidden=!msg}
+function clearResult(){current=null;$("status").textContent="";$("status").className="";$("sources").replaceChildren();$("downloads").hidden=true;$("saved").hidden=true;$("report").textContent="Waiting for the report."}
+function show(result){
+  current=result;
+  $("status").textContent=LABEL[result.status]||result.status;$("status").className="badge "+result.status;
+  const [body,list=""]=result.report.split(/\n## Sources\n/);
+  const out=$("report");out.replaceChildren();let ul=null;
+  for(const line of body.split("\n")){
+    if(line.startsWith("- ")){if(!ul){ul=el("ul");out.append(ul)}ul.append(el("li",line.slice(2).replace(/\*\*/g,"")));continue}
+    ul=null;const h=line.match(/^(#+) (.*)/);
+    if(h)out.append(el(h[1].length>2?"h4":"h3",h[2]));else if(line.trim())out.append(el("p",line))
+  }
+  const box=$("sources");box.replaceChildren(el("h3","Sources"));
+  for(const m of list.matchAll(/^(\d+)\. (.+)$/gm)){
+    const ref=m[2].trim(),found=(result.evidence||[]).filter(f=>f.source_reference===ref);
+    const d=el("details");d.append(el("summary",`[${m[1]}] ${found[0]?.source_title||ref}`));
+    if(/^https?:\/\//.test(ref)){const a=el("a",ref);a.href=ref;a.target="_blank";a.rel="noopener";d.append(a)}else d.append(el("p",ref));
+    for(const t of new Set(found.map(f=>f.text)))d.append(el("blockquote",t));
+    if(!found.length)d.append(el("p","Evidence text is not stored in this result."));
+    box.append(d)
+  }
+  $("downloads").hidden=false
+}
+async function api(url,options){
+  const r=await fetch(url,options),data=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(typeof data.detail==="string"?data.detail:`Request failed (${r.status}).`);
+  return data
+}
+function stop(){clearInterval(timer);$("go").disabled=false;$("file").disabled=false}
+$("go").onclick=async()=>{
+  const question=$("q").value.trim();
+  if(question.length<3)return fail("Enter a question first.");
+  fail("");clearResult();showAgents([]);$("go").disabled=true;$("file").disabled=true;
+  try{
+    const {job_id}=await api("/jobs",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question})});
+    const start=Date.now();let busy=false;
+    timer=setInterval(async()=>{
+      if(busy)return;busy=true;
+      try{
+        const job=await api("/jobs/"+job_id);showAgents(job.events);
+        $("note").textContent=`${job.state==="running"?"Researching":"Ended"}: ${Math.round((Date.now()-start)/1000)} s`;
+        if(job.state!=="running"){stop();if(job.state==="failed"){fail(job.error);$("report").textContent="No report was produced."}else show(job.result)}
+      }catch(e){stop();fail(e.message)}
+      busy=false
+    },1500)
+  }catch(e){stop();fail(e.message)}
+};
+$("file").onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    const data=JSON.parse(await f.text());if(typeof data.report!=="string")throw 0;
+    fail("");clearResult();showAgents([]);$("note").textContent="";$("q").value=data.question||"";
+    $("saved").textContent=`Saved result from ${f.name}. This is not a live run.`;show(data);$("saved").hidden=false
+  }catch{fail("That file is not a saved research result.")}
+  e.target.value=""
+};
+function save(name,text){const a=el("a");a.href=URL.createObjectURL(new Blob([text]));a.download=name;a.click();URL.revokeObjectURL(a.href)}
+$("md").onclick=()=>save("research-report.md",current.report);
+$("json").onclick=()=>save("research-result.json",JSON.stringify(current,null,2));
+$("uploadFile").onchange=()=>{
+  const file=$("uploadFile").files[0];
+  $("uploadBtn").disabled=!file;
+  $("uploadNote").textContent=file?`Selected: ${file.name} (${(file.size/1024/1024).toFixed(2)} MB)`:"PDF or TXT · up to 10 MB";
+  $("uploadError").hidden=true;
+};
+$("uploadBtn").onclick=async()=>{
+  const file=$("uploadFile").files[0];if(!file)return;
+  const ext=file.name.toLowerCase().split(".").pop();
+  if(!["pdf","txt"].includes(ext)){ $("uploadError").textContent="Only PDF and TXT files are supported.";$("uploadError").hidden=false;return; }
+  if(file.size>10*1024*1024){ $("uploadError").textContent="File is larger than the 10 MB limit.";$("uploadError").hidden=false;return; }
+  const form=new FormData();form.append("file",file);
+  $("uploadBtn").disabled=true;$("uploadFile").disabled=true;$("uploadError").hidden=true;$("uploadNote").textContent="Uploading and indexing…";
+  try{
+    const result=await api("/documents",{method:"POST",body:form});
+    $("uploadNote").textContent=`${result.message} ${result.chunks||0} chunks indexed.`;
+    $("uploadFile").value="";await loadDocuments();
+  }catch(error){$("uploadError").textContent=error.message;$("uploadError").hidden=false;$("uploadNote").textContent="Upload failed."}
+  finally{$("uploadBtn").disabled=!$("uploadFile").files[0];$("uploadFile").disabled=false}
+};
+$("refreshDocs").onclick=loadDocuments;
+showAgents([]);
+loadDocuments();
+api("/health").then(h=>$("health").textContent=h.status==="ok"?"Service online":"Service needs setup").catch(()=>$("health").textContent="Service offline");
+</script>
+</body>
+</html>
